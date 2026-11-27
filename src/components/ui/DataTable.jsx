@@ -162,12 +162,10 @@ function VirtualizedBody({
     count: rows.length,
     getScrollElement: () => scrollRef.current,
     estimateSize: () => rowHeight,
+    // Keep measured heights with their rows when sorting or filtering moves them.
+    getItemKey: (index) => resolveKey(rows[index], index),
     overscan: 12,
-    measureElement:
-      typeof window !== "undefined" &&
-      navigator.userAgent.indexOf("Firefox") === -1
-        ? (el) => el.getBoundingClientRect().height
-        : undefined,
+    measureElement: (el) => el.getBoundingClientRect().height,
   });
 
   return (
@@ -233,7 +231,7 @@ function VirtualizedBody({
             const row = rows[virtualRow.index];
             return (
               <div
-                key={resolveKey(row, virtualRow.index)}
+                key={virtualRow.key}
                 role="row"
                 aria-rowindex={virtualRow.index + 2}
                 data-index={virtualRow.index}
