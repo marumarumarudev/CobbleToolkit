@@ -1,5 +1,6 @@
 "use client";
 
+import { biomeName, resolveBiomeTag } from "@/utils/biomeTags";
 import ScannerErrorNotice from "@/components/ScannerErrorNotice";
 import { useState, useEffect, useMemo, useRef, useId } from "react";
 import { parseCobblemonZip } from "@/utils/spawnParser";
@@ -217,7 +218,7 @@ export default function SpawnScanner() {
     ));
   }, []);
 
-  // Biome tags map loaded from BiomeTags.md — resolves tag details.
+  // Versioned biome tag definitions for the details panel.
   const [biomeTagsMap, setBiomeTagsMap] = useState({});
   const [biomeTagsLoaded, setBiomeTagsLoaded] = useState(false);
 
@@ -252,29 +253,6 @@ export default function SpawnScanner() {
     return () => document.removeEventListener("keydown", handleEscape);
   }, [biomeDetails]);
 
-  const resolveBiomeTagEntries = (raw) => {
-    if (!raw) return [];
-    const s = String(raw).trim();
-    const candidates = new Set();
-    if (s.startsWith("#")) {
-      candidates.add(s);
-      candidates.add(s.toLowerCase());
-    } else {
-      const base = s.toLowerCase().replace(/\s+/g, "_");
-      const withIs = base.startsWith("is_") ? base : `is_${base}`;
-      candidates.add(`#${base}`);
-      candidates.add(`#${withIs}`);
-      candidates.add(`#cobblemon:${base}`);
-      candidates.add(`#cobblemon:${withIs}`);
-      candidates.add(`#minecraft:${base}`);
-      candidates.add(`#minecraft:${withIs}`);
-    }
-    for (const key of candidates) {
-      if (biomeTagsMap[key]?.length) return biomeTagsMap[key];
-    }
-    return [];
-  };
-
   const { data, loading, unavailableFiles, error } = useScannerLifecycle(SCANNER_CONFIG);
   const { spawnReports: fileReports } = data;
   const { addSharedFile } = useSharedFiles();
@@ -285,46 +263,19 @@ export default function SpawnScanner() {
     document.title = "Spawn Scanner | CobbleToolkit";
   }, []);
 
-  // Load + parse BiomeTags.md for biome details
   useEffect(() => {
     let cancelled = false;
-
-    const parseBiomeTagsMarkdown = (markdownText) => {
-      const lines = markdownText.split(/\r?\n/);
-      const map = {};
-      let currentTag = null;
-      for (const raw of lines) {
-        const line = raw.trim();
-        const tagMatch = line.match(
-          /<summary><b>Tag:<\/b>\s*(#[^<\s]+)\s*<\/summary>/i
-        );
-        if (tagMatch) {
-          currentTag = tagMatch[1];
-          if (!map[currentTag]) map[currentTag] = [];
-          continue;
-        }
-        if (currentTag) {
-          if (line.startsWith("- ")) {
-            const entry = line.slice(2).trim();
-            if (entry) map[currentTag].push(entry);
-          } else if (line.includes("</details>")) {
-            currentTag = null;
-          }
-        }
-      }
-      return map;
-    };
 
     const fetchAndParse = async () => {
       if (biomeTagsLoaded) return;
       try {
-        const resp = await fetch(withBasePath("/BiomeTags.md"), {
+        const resp = await fetch(withBasePath("/data/biomeTags.json"), {
           cache: "no-store",
         });
         if (resp.ok) {
-          const text = await resp.text();
+          const { tags } = await resp.json();
           if (!cancelled) {
-            setBiomeTagsMap(parseBiomeTagsMarkdown(text) || {});
+            setBiomeTagsMap(tags || {});
             setBiomeTagsLoaded(true);
           }
           return;
@@ -475,8 +426,7 @@ export default function SpawnScanner() {
             );
           }
 
-          const entries = resolveBiomeTagEntries(tok);
-          const content = { title: tok, entries };
+          const content = { title: tok };
           const triggerKey = JSON.stringify([groupKey, i]);
           return (
             <button
@@ -629,6 +579,8 @@ export default function SpawnScanner() {
   ].filter(Boolean);
   const hasData = fileReports.length > 0;
 
+  const biomeReference = biomeDetails ? resolveBiomeTag(biomeDetails.content.title, biomeTagsMap) : null;
+
   return (
     <div className="flex flex-col gap-4">
       <header className="dex-console">
@@ -661,12 +613,12 @@ export default function SpawnScanner() {
           <code className="font-mono text-accent">#cobblemon:is_arid</code>{" "}
           can be opened to see their biomes. See the{" "}
           <a
-            href="https://gitlab.com/cable-mc/cobblemon/-/blob/main/docs/cobblemon-tags/1.6.1/BiomeTags.md"
+            href="https://modrinth.com/mod/cobblemon/version/PdOzYHKU"
             target="_blank"
             rel="noopener noreferrer"
             className="text-accent hover:underline"
           >
-            Cobblemon 1.6.1 biome tag reference
+            Cobblemon 1.8.4 reference release
           </a>
           .
           </p>
@@ -863,11 +815,12 @@ export default function SpawnScanner() {
           id={biomePanelId}
           role="dialog"
           aria-labelledby={biomeTitleId}
-          className="fixed bottom-2 right-2 z-50 flex max-h-[calc(100dvh-1rem)] w-[calc(100vw-1rem)] max-w-md flex-col rounded-lg border border-border bg-bg-base text-sm text-text-primary"
+          className="fixed bottom-2 right-2 z-50 flex max-h-[calc(100dvh-1rem)] w-[calc(100vw-1rem)] max-w-lg flex-col rounded-lg border border-border bg-bg-base text-sm text-text-primary"
         >
           <div className="flex shrink-0 items-start justify-between gap-3 border-b border-border p-3">
-            <h2 id={biomeTitleId} className="min-w-0 max-h-[25dvh] overflow-y-auto wrap-anywhere font-semibold">
-              {biomeDetails.content.title}
+            <h2 className="min-w-0 max-h-[25dvh] overflow-y-auto wrap-anywhere font-semibold">
+              Biome tag details
+              <code id={biomeTitleId} className="mt-1 block text-xs font-normal text-accent">{biomeDetails.content.title}</code>
             </h2>
             <button
               ref={biomeCloseRef}
@@ -880,16 +833,48 @@ export default function SpawnScanner() {
             </button>
           </div>
           <div tabIndex={0} aria-label="Biome entries" className="min-h-0 overflow-y-auto px-3 py-2 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent">
-            {biomeDetails.content.entries.length > 0 ? (
-              <ul className="grid grid-cols-1 gap-1 sm:grid-cols-2">
-                {biomeDetails.content.entries.map((entry, index) => (
-                  <li key={index} className="min-w-0 wrap-anywhere leading-5 text-text-secondary">
-                    {entry}
-                  </li>
-                ))}
-              </ul>
+            <p className="mb-3 text-xs text-text-secondary">Cobblemon 1.8.4 + Minecraft Java 1.21.1 reference. Your server’s mods and datapacks may differ.</p>
+            {!biomeTagsLoaded ? <p>Loading biome reference…</p> : !Object.keys(biomeTagsMap).length ? (
+              <p>Could not load the biome reference.</p>
             ) : (
-              <p className="text-text-secondary">No entries found for this tag</p>
+              <>
+                {[["Minecraft biomes", true], ["Mod and datapack biomes (if installed)", false]].map(([label, vanilla]) => {
+                  const matches = biomeReference.biomes.filter((id) => id.startsWith("minecraft:") === vanilla);
+                  if (!vanilla && !matches.length) return null;
+                  return (
+                    <section key={label} className="mb-3">
+                      <h3 className="mb-1 font-semibold">{label} ({matches.length})</h3>
+                      {matches.length ? (
+                        <ul className="grid grid-cols-1 gap-x-4 sm:grid-cols-2">
+                          {matches.map((id) => (
+                            <li key={id} className="min-w-0 border-b border-border py-2 wrap-anywhere">
+                              <span className="block font-medium">{biomeName(id)}</span>
+                              <code className="text-xs text-text-secondary">{id}</code>
+                            </li>
+                          ))}
+                        </ul>
+                      ) : <p className="text-text-secondary">No Minecraft biomes found in this reference.</p>}
+                    </section>
+                  );
+                })}
+                {biomeReference.unresolved.length > 0 && (
+                  <div className="mt-3 text-text-secondary">
+                    <h3 className="font-semibold">Unresolved tags</h3>
+                    <p className="text-xs">This reference could not expand these tags. They may require additional mods or datapacks.</p>
+                    <ul className="mt-1 space-y-1 font-mono text-xs wrap-anywhere">
+                      {biomeReference.unresolved.map((tag) => <li key={tag}>{tag}</li>)}
+                    </ul>
+                  </div>
+                )}
+                {biomeReference.included.length > 0 && (
+                  <details className="my-3 text-text-secondary">
+                    <summary className="cursor-pointer">Included tags ({biomeReference.included.length})</summary>
+                    <ul className="mt-1 space-y-1 font-mono text-xs wrap-anywhere">
+                      {biomeReference.included.map((tag) => <li key={tag}>{tag}</li>)}
+                    </ul>
+                  </details>
+                )}
+              </>
             )}
           </div>
           <p className="shrink-0 border-t border-border px-3 py-2 text-xs text-text-secondary">

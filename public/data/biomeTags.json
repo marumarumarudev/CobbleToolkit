@@ -1,0 +1,6087 @@
+{
+  "sources": {
+    "cobblemon": "https://modrinth.com/mod/cobblemon/version/PdOzYHKU",
+    "minecraft": "https://github.com/misode/mcmeta/tree/1.21.1-data"
+  },
+  "tags": {
+    "#cobblemon:evolution/regional/bergmite_hisuibiome": [
+      "#cobblemon:is_glacial"
+    ],
+    "#cobblemon:evolution/regional/bergmite_kalosbiome": [
+      "#cobblemon:is_frozen_ocean"
+    ],
+    "#cobblemon:evolution/regional/cubone_alolabiome": [
+      "#cobblemon:is_volcanic"
+    ],
+    "#cobblemon:evolution/regional/cubone_kantobiome": [
+      "#cobblemon:is_sandy"
+    ],
+    "#cobblemon:evolution/regional/dartrix_alolabiome": [
+      "#cobblemon:is_forest",
+      "#cobblemon:is_taiga",
+      "#cobblemon:is_tropical_island"
+    ],
+    "#cobblemon:evolution/regional/dartrix_hisuibiome": [
+      "#cobblemon:is_snowy_forest",
+      "#cobblemon:is_snowy_taiga"
+    ],
+    "#cobblemon:evolution/regional/dewott_hisuibiome": [
+      "#cobblemon:is_coast",
+      "minecraft:snowy_beach",
+      "#cobblemon:is_cold_ocean"
+    ],
+    "#cobblemon:evolution/regional/dewott_unovabiome": [
+      "#cobblemon:is_beach",
+      "#cobblemon:is_lukewarm_ocean",
+      "#cobblemon:is_temperate_ocean",
+      "#cobblemon:is_tropical_island",
+      "#cobblemon:is_warm_ocean"
+    ],
+    "#cobblemon:evolution/regional/exeggcute_alolabiome": [
+      "#cobblemon:is_beach",
+      "#cobblemon:is_tropical_island"
+    ],
+    "#cobblemon:evolution/regional/exeggcute_kantobiome": [
+      "#cobblemon:is_jungle",
+      "#cobblemon:is_savanna"
+    ],
+    "#cobblemon:evolution/regional/goomy_hisuibiome": [
+      "#cobblemon:is_dripstone",
+      "#cobblemon:is_lush"
+    ],
+    "#cobblemon:evolution/regional/goomy_kalosbiome": [
+      "#cobblemon:is_swamp"
+    ],
+    "#cobblemon:evolution/regional/koffing_galarbiome": [
+      "#cobblemon:is_magical",
+      "#cobblemon:is_spooky"
+    ],
+    "#cobblemon:evolution/regional/koffing_kantobiome": [
+      "#cobblemon:is_plains",
+      "#cobblemon:nether/is_toxic"
+    ],
+    "#cobblemon:evolution/regional/mimejr_galarbiome": [
+      "#cobblemon:is_snowy"
+    ],
+    "#cobblemon:evolution/regional/mimejr_sinnohbiome": [
+      "#cobblemon:is_plains"
+    ],
+    "#cobblemon:evolution/regional/petilil_hisuibiome": [
+      "#cobblemon:is_mountain"
+    ],
+    "#cobblemon:evolution/regional/petilil_unovabiome": [
+      "#cobblemon:is_floral",
+      "#cobblemon:is_forest",
+      "#cobblemon:is_tropical_island"
+    ],
+    "#cobblemon:evolution/regional/pikachu_alolabiome": [
+      "#cobblemon:is_beach",
+      "#cobblemon:is_tropical_island"
+    ],
+    "#cobblemon:evolution/regional/pikachu_kantobiome": [
+      "#cobblemon:is_forest"
+    ],
+    "#cobblemon:evolution/regional/quilava_hisuibiome": [
+      "#cobblemon:is_taiga",
+      "#cobblemon:nether/is_crimson",
+      "#cobblemon:nether/is_forest",
+      "#cobblemon:nether/is_overgrowth"
+    ],
+    "#cobblemon:evolution/regional/quilava_johtobiome": [
+      "#cobblemon:is_temperate"
+    ],
+    "#cobblemon:evolution/regional/rufflet_hisuibiome": [
+      "#cobblemon:is_mountain"
+    ],
+    "#cobblemon:evolution/regional/rufflet_unovabiome": [
+      "#cobblemon:is_badlands",
+      "#cobblemon:is_hills"
+    ],
+    "#cobblemon:evolution/vivillon/archipelago": [
+      "#cobblemon:is_mushroom"
+    ],
+    "#cobblemon:evolution/vivillon/archipelago_anti": [
+      "#cobblemon:is_magical",
+      "#cobblemon:is_spooky",
+      "#cobblemon:is_swamp"
+    ],
+    "#cobblemon:evolution/vivillon/continental": [
+      "#cobblemon:is_plains"
+    ],
+    "#cobblemon:evolution/vivillon/continental_anti": [
+      "#cobblemon:is_floral",
+      "#cobblemon:is_mushroom",
+      "#cobblemon:is_savanna",
+      "minecraft:sunflower_plains"
+    ],
+    "#cobblemon:evolution/vivillon/elegant": [
+      "#cobblemon:is_spooky",
+      "#cobblemon:is_magical"
+    ],
+    "#cobblemon:evolution/vivillon/elegant_anti": [
+      "#cobblemon:is_mountain"
+    ],
+    "#cobblemon:evolution/vivillon/fancy": [
+      "#cobblemon:is_cherry_blossom"
+    ],
+    "#cobblemon:evolution/vivillon/forsaken": [
+      "#cobblemon:is_deep_dark"
+    ],
+    "#cobblemon:evolution/vivillon/garden": [
+      "#cobblemon:is_forest"
+    ],
+    "#cobblemon:evolution/vivillon/garden_anti": [
+      "#cobblemon:is_cherry_blossom",
+      "#cobblemon:is_floral",
+      "#cobblemon:is_jungle",
+      "#cobblemon:is_magical",
+      "#cobblemon:is_mountain",
+      "#cobblemon:is_mushroom",
+      "#cobblemon:is_plains",
+      "#cobblemon:is_spooky",
+      "#cobblemon:is_swamp"
+    ],
+    "#cobblemon:evolution/vivillon/high_plains": [
+      "#cobblemon:is_badlands"
+    ],
+    "#cobblemon:evolution/vivillon/icy_snow": [
+      "#cobblemon:is_taiga"
+    ],
+    "#cobblemon:evolution/vivillon/icy_snow_anti": [
+      "#cobblemon:is_mountain"
+    ],
+    "#cobblemon:evolution/vivillon/inferno": [
+      "#minecraft:is_nether"
+    ],
+    "#cobblemon:evolution/vivillon/jungle": [
+      "#cobblemon:is_jungle"
+    ],
+    "#cobblemon:evolution/vivillon/jungle_anti": [
+      "#cobblemon:is_mountain"
+    ],
+    "#cobblemon:evolution/vivillon/marine": [
+      "#cobblemon:is_ocean"
+    ],
+    "#cobblemon:evolution/vivillon/marine_anti": [
+      "#cobblemon:is_warm_ocean",
+      "#cobblemon:is_frozen_ocean"
+    ],
+    "#cobblemon:evolution/vivillon/meadow": [
+      "#cobblemon:is_floral"
+    ],
+    "#cobblemon:evolution/vivillon/meadow_anti": [
+      "#cobblemon:is_cherry_blossom",
+      "#cobblemon:is_magical",
+      "minecraft:sunflower_plains"
+    ],
+    "#cobblemon:evolution/vivillon/monsoon": [
+      "#cobblemon:is_mountain",
+      "#cobblemon:is_peak"
+    ],
+    "#cobblemon:evolution/vivillon/monsoon_anti": [
+      "#cobblemon:is_badlands",
+      "#cobblemon:is_floral",
+      "#cobblemon:is_desert",
+      "#cobblemon:is_mushroom",
+      "#cobblemon:is_tropical_island"
+    ],
+    "#cobblemon:evolution/vivillon/ocean": [
+      "#cobblemon:is_coast",
+      "#cobblemon:is_warm_ocean"
+    ],
+    "#cobblemon:evolution/vivillon/ocean_anti": [
+      "#cobblemon:is_cold_ocean",
+      "#cobblemon:is_frozen_ocean",
+      "#cobblemon:is_lukewarm_ocean",
+      "#cobblemon:is_temperate_ocean"
+    ],
+    "#cobblemon:evolution/vivillon/polar": [
+      "#cobblemon:is_frozen_ocean"
+    ],
+    "#cobblemon:evolution/vivillon/river": [
+      "#cobblemon:is_river",
+      "#cobblemon:is_swamp"
+    ],
+    "#cobblemon:evolution/vivillon/river_anti": [
+      "#cobblemon:is_forest",
+      "#cobblemon:is_jungle",
+      "#cobblemon:is_magical",
+      "#cobblemon:is_spooky"
+    ],
+    "#cobblemon:evolution/vivillon/sandstorm": [
+      "#cobblemon:is_desert"
+    ],
+    "#cobblemon:evolution/vivillon/sandstorm_anti": [
+      "#cobblemon:is_badlands"
+    ],
+    "#cobblemon:evolution/vivillon/savanna": [
+      "#cobblemon:is_savanna"
+    ],
+    "#cobblemon:evolution/vivillon/savanna_anti": [
+      "#cobblemon:is_badlands",
+      "#cobblemon:is_desert",
+      "#cobblemon:is_floral",
+      "#cobblemon:is_mountain"
+    ],
+    "#cobblemon:evolution/vivillon/sun": [
+      "#cobblemon:is_sky",
+      "#cobblemon:is_volcanic",
+      "minecraft:sunflower_plains"
+    ],
+    "#cobblemon:evolution/vivillon/tundra": [
+      "#cobblemon:is_tundra",
+      "#cobblemon:is_snowy_forest",
+      "#cobblemon:is_glacial"
+    ],
+    "#cobblemon:evolution/vivillon/tundra_anti": [
+      "#cobblemon:is_mountain"
+    ],
+    "#cobblemon:evolution/vivillon/void": [
+      "#minecraft:is_end"
+    ],
+    "#cobblemon:form_change/bagworm_cloak/plant_cloak": [
+      "#cobblemon:is_lush",
+      "#cobblemon:is_forest",
+      "#cobblemon:is_jungle",
+      "#cobblemon:is_bamboo",
+      "#cobblemon:is_floral",
+      "#cobblemon:is_plains",
+      "#cobblemon:is_swamp",
+      "#cobblemon:is_tropical_island",
+      "#cobblemon:nether/is_forest",
+      "#cobblemon:nether/is_overgrowth"
+    ],
+    "#cobblemon:form_change/bagworm_cloak/sandy_cloak": [
+      "#cobblemon:is_sandy",
+      "#cobblemon:is_beach",
+      "#cobblemon:is_cave",
+      "#cobblemon:is_dripstone",
+      "#cobblemon:nether/is_desert",
+      "#cobblemon:nether/is_soul_sand"
+    ],
+    "#cobblemon:form_change/bagworm_cloak/trash_cloak": [
+      "#cobblemon:is_deep_dark",
+      "#minecraft:is_end",
+      "#cobblemon:is_snowy",
+      "#cobblemon:is_taiga",
+      "#cobblemon:is_mushroom",
+      "#cobblemon:nether/is_fungus",
+      "#cobblemon:nether/is_frozen"
+    ],
+    "#cobblemon:has_block/acacia_log": [
+      "minecraft:savanna",
+      "minecraft:savanna_plateau",
+      "minecraft:windswept_savanna",
+      {
+        "id": "#c:tree/savanna",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:lush_desert",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:amethyst_canyon",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:amethyst_rainforest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:araucaria_savanna",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:baobab_savanna",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:ironwood_gour",
+        "required": false
+      },
+      {
+        "id": "terralith:arid_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:ashen_savanna",
+        "required": false
+      },
+      {
+        "id": "terralith:fractured_savanna",
+        "required": false
+      },
+      {
+        "id": "terralith:hot_shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:moonlight_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:moonlight_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:savanna_badlands",
+        "required": false
+      },
+      {
+        "id": "terralith:savanna_slopes",
+        "required": false
+      },
+      {
+        "id": "wythers:bamboo_jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:bamboo_jungle_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:bamboo_jungle_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:bayou",
+        "required": false
+      },
+      {
+        "id": "wythers:dry_savanna",
+        "required": false
+      },
+      {
+        "id": "wythers:dry_tropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_danei_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_salubris_woodland",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_savanna",
+        "required": false
+      },
+      {
+        "id": "wythers:flowering_platanal",
+        "required": false
+      },
+      {
+        "id": "wythers:huangshan_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:humid_tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:jacaranda_savanna",
+        "required": false
+      },
+      {
+        "id": "wythers:jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:jungle_island",
+        "required": false
+      },
+      {
+        "id": "wythers:lapacho_plains",
+        "required": false
+      },
+      {
+        "id": "wythers:mediterranean_island_thermal_spring",
+        "required": false
+      },
+      {
+        "id": "wythers:mediterranean_island",
+        "required": false
+      },
+      {
+        "id": "wythers:mushroom_island",
+        "required": false
+      },
+      {
+        "id": "wythers:pantanal",
+        "required": false
+      },
+      {
+        "id": "wythers:sakura_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:savanna_badlands",
+        "required": false
+      },
+      {
+        "id": "wythers:scrub_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:tsingy_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:wooded_desert",
+        "required": false
+      },
+      {
+        "id": "wythers:wooded_savanna",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/apricorn_log": [
+      "minecraft:sparse_jungle",
+      "#cobblemon:is_badlands",
+      "#cobblemon:is_desert",
+      "#cobblemon:is_forest",
+      "#cobblemon:is_grassland",
+      "#cobblemon:is_hills",
+      "#cobblemon:is_jungle",
+      "#cobblemon:is_snowy_forest",
+      "#cobblemon:is_swamp",
+      "#cobblemon:is_taiga",
+      "#cobblemon:is_tundra"
+    ],
+    "#cobblemon:has_block/birch_log": [
+      "minecraft:birch_forest",
+      "minecraft:flower_forest",
+      "minecraft:forest",
+      "minecraft:old_growth_birch_forest",
+      {
+        "id": "#c:is_birch_forest",
+        "required": false
+      },
+      {
+        "id": "#clifftree:birch_forests",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:aspen_glade",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:auroral_garden",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:seasonal_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:seasonal_orchard",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:autumnal_forest",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:rainforest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:howling_peaks",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:overgrowth_woodlands",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:temperate_grove",
+        "required": false
+      },
+      {
+        "id": "clifftree:bog",
+        "required": false
+      },
+      {
+        "id": "terralith:alpine_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:arid_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:birch_taiga",
+        "required": false
+      },
+      {
+        "id": "terralith:blooming_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:cloud_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:haze_mountain",
+        "required": false
+      },
+      {
+        "id": "terralith:lavender_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:lavender_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:lush_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:orchid_swamp",
+        "required": false
+      },
+      {
+        "id": "terralith:sakura_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:sakura_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:shield",
+        "required": false
+      },
+      {
+        "id": "terralith:temperate_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:white_cliffs",
+        "required": false
+      },
+      {
+        "id": "terralith:yosemite_lowlands",
+        "required": false
+      },
+      {
+        "id": "wythers:aspen_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_birch_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_flower_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:birch_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:birch_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:boreal_forest_red",
+        "required": false
+      },
+      {
+        "id": "wythers:boreal_forest_yellow",
+        "required": false
+      },
+      {
+        "id": "wythers:cool_forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:cool_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_danei_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_woodland",
+        "required": false
+      },
+      {
+        "id": "wythers:sparse_eucalyptus_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:sparse_eucalyptus_woodland",
+        "required": false
+      },
+      {
+        "id": "wythers:thermal_taiga_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:thermal_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_island",
+        "required": false
+      },
+      {
+        "id": "wythers:warm_birch_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:waterlily_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:windswept_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/cherry_log": [
+      "#cobblemon:is_cherry_blossom"
+    ],
+    "#cobblemon:has_block/crimson_log": [
+      "minecraft:crimson_forest",
+      {
+        "id": "betternether:crimson_glowing_woods",
+        "required": false
+      },
+      {
+        "id": "betternether:crimson_pinewood",
+        "required": false
+      },
+      {
+        "id": "netherdescent:crimson_gardens",
+        "required": false
+      },
+      {
+        "id": "gardens_of_the_dead:whistling_woods",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/dark_oak_log": [
+      "minecraft:dark_forest",
+      {
+        "id": "biomesoplenty:mystic_grove",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:pumpkin_patch",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:seasonal_forest",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:autumnal_forest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:coconino_meadow",
+        "required": false
+      },
+      {
+        "id": "terralith:lavender_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:lavender_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:mirage_isles",
+        "required": false
+      },
+      {
+        "id": "terralith:temperate_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:ancient_moss_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:ancient_mossy_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:dry_tropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_savanna",
+        "required": false
+      },
+      {
+        "id": "wythers:highland_tropical_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:humid_tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:pantanal",
+        "required": false
+      },
+      {
+        "id": "wythers:phantasmal_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:phantasmal_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:sparse_bamboo_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:tsingy_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:waterlily_swamp",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/flowering_azalea_leaves": [
+      "minecraft:lush_caves",
+      {
+        "id": "terralith:amethyst_canyon",
+        "required": false
+      },
+      {
+        "id": "terralith:amethyst_rainforest",
+        "required": false
+      },
+      {
+        "id": "terralith:blooming_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:desert_oasis",
+        "required": false
+      },
+      {
+        "id": "terralith:desert_spires",
+        "required": false
+      },
+      {
+        "id": "terralith:red_oasis",
+        "required": false
+      },
+      {
+        "id": "terralith:sandstone_valley",
+        "required": false
+      },
+      {
+        "id": "wythers:ancient_mossy_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:flowering_platanal",
+        "required": false
+      },
+      {
+        "id": "wythers:jacaranda_savanna",
+        "required": false
+      },
+      {
+        "id": "wythers:lush_shroom_cave",
+        "required": false
+      },
+      {
+        "id": "wythers:mossy_cave",
+        "required": false
+      },
+      {
+        "id": "wythers:pantanal",
+        "required": false
+      },
+      {
+        "id": "wythers:sandy_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:sparse_bamboo_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_island",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:tsingy_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/gravel": [
+      "minecraft:windswept_gravelly_hills",
+      {
+        "id": "biomesoplenty:cold_desert",
+        "required": false
+      },
+      {
+        "id": "clifftree:gravelly_beach",
+        "required": false
+      },
+      {
+        "id": "terralith:gravel_beach",
+        "required": false
+      },
+      {
+        "id": "terralith:gravel_desert",
+        "required": false
+      },
+      {
+        "id": "wythers:gravelly_beach",
+        "required": false
+      },
+      {
+        "id": "wythers:gravelly_river",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/jungle_log": [
+      "#minecraft:is_jungle",
+      {
+        "id": "#c:tree/jungle",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:fungal_jungle",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:rainforest",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:rainforest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:crag_gardens",
+        "required": false
+      },
+      {
+        "id": "terralith:jungle_mountains",
+        "required": false
+      },
+      {
+        "id": "terralith:rocky_jungle",
+        "required": false
+      },
+      {
+        "id": "terralith:tropical_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:bamboo_jungle_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:desert_island",
+        "required": false
+      },
+      {
+        "id": "wythers:desert_lake",
+        "required": false
+      },
+      {
+        "id": "wythers:desert_river",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_danei_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:flowering_platanal",
+        "required": false
+      },
+      {
+        "id": "wythers:humid_tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:jacaranda_savanna",
+        "required": false
+      },
+      {
+        "id": "wythers:jungle_island",
+        "required": false
+      },
+      {
+        "id": "wythers:lapacho_plains",
+        "required": false
+      },
+      {
+        "id": "wythers:mushroom_island",
+        "required": false
+      },
+      {
+        "id": "wythers:pantanal",
+        "required": false
+      },
+      {
+        "id": "wythers:sandy_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:sparse_bamboo_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:sparse_eucalyptus_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_island",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_rainforest",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/mangrove_log": [
+      "minecraft:mangrove_swamp",
+      {
+        "id": "terralith:cave/underground_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:coastal_mangrove",
+        "required": false
+      },
+      {
+        "id": "wythers:dry_tropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_danei_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_savanna",
+        "required": false
+      },
+      {
+        "id": "wythers:forbidden_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:highland_tropical_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:jungle_island",
+        "required": false
+      },
+      {
+        "id": "wythers:mushroom_island",
+        "required": false
+      },
+      {
+        "id": "wythers:sparse_eucalyptus_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:tangled_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_island",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_rainforest",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/mud": [
+      "minecraft:mangrove_swamp",
+      {
+        "id": "blooming_biosphere:marsh",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:rainforest",
+        "required": false
+      },
+      {
+        "id": "clifftree:bog",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/underground_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:coastal_mangrove",
+        "required": false
+      },
+      {
+        "id": "wythers:dripleaf_swamp",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/oak_log": [
+      "minecraft:flower_forest",
+      "minecraft:forest",
+      "minecraft:swamp",
+      "minecraft:windswept_forest",
+      "minecraft:wooded_badlands",
+      {
+        "id": "biomesoplenty:dead_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:dryland",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:floodplain",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:lavender_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:maple_woods",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:muskeg",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:mystic_grove",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:old_growth_woodland",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:orchard",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:origin_valley",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:prairie",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:seasonal_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:snowy_maple_woods",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:woodland",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:marsh",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:oak_woodland",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:rainforest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:coconino_meadow",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:forgotten_forest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:mojave_desert",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:orchard",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:prairie",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:temperate_grove",
+        "required": false
+      },
+      {
+        "id": "clifftree:sparse_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:alpha_islands",
+        "required": false
+      },
+      {
+        "id": "terralith:alpha_islands_winter",
+        "required": false
+      },
+      {
+        "id": "terralith:birch_taiga",
+        "required": false
+      },
+      {
+        "id": "terralith:blooming_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:desert_oasis",
+        "required": false
+      },
+      {
+        "id": "terralith:desert_spires",
+        "required": false
+      },
+      {
+        "id": "terralith:forested_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:fractured_savanna",
+        "required": false
+      },
+      {
+        "id": "terralith:haze_mountain",
+        "required": false
+      },
+      {
+        "id": "terralith:ice_marsh",
+        "required": false
+      },
+      {
+        "id": "terralith:lavender_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:lavender_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:lush_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:mirage_isles",
+        "required": false
+      },
+      {
+        "id": "terralith:red_oasis",
+        "required": false
+      },
+      {
+        "id": "terralith:sakura_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:sakura_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:sandstone_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:temperate_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:ancient_tropical_beech_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:ancient_emerald_beech_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:ancient_golden_beech_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:ancient_oak_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_flower_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:boreal_forest_yellow",
+        "required": false
+      },
+      {
+        "id": "wythers:cool_forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:cool_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:dry_tropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:birch_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:boreal_forest_red",
+        "required": false
+      },
+      {
+        "id": "wythers:boreal_forest_yellow",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_temperate_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:flowering_platanal",
+        "required": false
+      },
+      {
+        "id": "wythers:forbidden_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:highland_tropical_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:tangled_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:humid_tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:jacaranda_savanna",
+        "required": false
+      },
+      {
+        "id": "wythers:jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:jungle_island",
+        "required": false
+      },
+      {
+        "id": "wythers:lapacho_plains",
+        "required": false
+      },
+      {
+        "id": "wythers:larch_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:maple_mountains",
+        "required": false
+      },
+      {
+        "id": "wythers:mushroom_island",
+        "required": false
+      },
+      {
+        "id": "wythers:sandy_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:savanna_badlands",
+        "required": false
+      },
+      {
+        "id": "wythers:sparse_bamboo_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:spring_flower_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:subtropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:subtropical_forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_island",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_rainforest_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:tsingy_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:windswept_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/red_sand": [
+      "#minecraft:is_badlands",
+      {
+        "id": "biomeswevegone:atacama_outback",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:red_rock_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:ancient_sands",
+        "required": false
+      },
+      {
+        "id": "terralith:arid_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:bryce_canyon",
+        "required": false
+      },
+      {
+        "id": "terralith:painted_mountains",
+        "required": false
+      },
+      {
+        "id": "terralith:red_oasis",
+        "required": false
+      },
+      {
+        "id": "wythers:ayers_rock",
+        "required": false
+      },
+      {
+        "id": "wythers:badlands_desert",
+        "required": false
+      },
+      {
+        "id": "wythers:badlands_jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:billabong",
+        "required": false
+      },
+      {
+        "id": "wythers:kwongan_heath",
+        "required": false
+      },
+      {
+        "id": "wythers:outback_desert",
+        "required": false
+      },
+      {
+        "id": "wythers:outback",
+        "required": false
+      },
+      {
+        "id": "wythers:red_desert",
+        "required": false
+      },
+      {
+        "id": "wythers:red_rock_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:wooded_badlands",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/sand": [
+      "minecraft:desert",
+      {
+        "id": "blooming_biosphere:chaparral",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:mojave_desert",
+        "required": false
+      },
+      {
+        "id": "clifftree:oasis",
+        "required": false
+      },
+      {
+        "id": "clifftree:shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:ancient_sands",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/desert_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:desert_canyon",
+        "required": false
+      },
+      {
+        "id": "terralith:desert_oasis",
+        "required": false
+      },
+      {
+        "id": "terralith:desert_spires",
+        "required": false
+      },
+      {
+        "id": "terralith:lush_desert",
+        "required": false
+      },
+      {
+        "id": "terralith:sandstone_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:white_mesa",
+        "required": false
+      },
+      {
+        "id": "wythers:cactus_desert",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_desert",
+        "required": false
+      },
+      {
+        "id": "wythers:desert_island",
+        "required": false
+      },
+      {
+        "id": "wythers:desert_pinnacles",
+        "required": false
+      },
+      {
+        "id": "wythers:guelta",
+        "required": false
+      },
+      {
+        "id": "wythers:sand_dunes",
+        "required": false
+      },
+      {
+        "id": "wythers:sandy_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:wooded_desert",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/spruce_log": [
+      "minecraft:grove",
+      "minecraft:old_growth_pine_taiga",
+      "minecraft:old_growth_spruce_taiga",
+      "minecraft:snowy_taiga",
+      "minecraft:taiga",
+      "minecraft:windswept_forest",
+      {
+        "id": "biomesoplenty:dead_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:field",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:forested_field",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:hot_springs",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:jade_cliffs",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:maple_woods",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:mediterranean_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:snowy_maple_woods",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:wetland",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:autumnal_forest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:pumpkin_valley",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:canadian_shield",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:coniferous_forest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:crimson_tundra",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:eroded_borealis",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:frosted_coniferous_forest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:frosted_taiga",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:howling_peaks",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:maple_taiga",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:redwood_thicket",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:rose_fields",
+        "required": false
+      },
+      {
+        "id": "clifftree:bog",
+        "required": false
+      },
+      {
+        "id": "clifftree:snowy_old_growth_taiga",
+        "required": false
+      },
+      {
+        "id": "terralith:alpine_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:alpine_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:bryce_canyon",
+        "required": false
+      },
+      {
+        "id": "terralith:cloud_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:cold_shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:forested_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:haze_mountain",
+        "required": false
+      },
+      {
+        "id": "terralith:ice_marsh",
+        "required": false
+      },
+      {
+        "id": "terralith:lush_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:rocky_shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:sakura_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:sakura_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:shield",
+        "required": false
+      },
+      {
+        "id": "terralith:siberian_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:siberian_taiga",
+        "required": false
+      },
+      {
+        "id": "terralith:snowy_maple_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:snowy_shield",
+        "required": false
+      },
+      {
+        "id": "terralith:wintry_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:wintry_lowlands",
+        "required": false
+      },
+      {
+        "id": "terralith:yellowstone",
+        "required": false
+      },
+      {
+        "id": "terralith:yosemite_lowlands",
+        "required": false
+      },
+      {
+        "id": "wythers:ancient_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:bamboo_jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:birch_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:boreal_forest_red",
+        "required": false
+      },
+      {
+        "id": "wythers:boreal_forest_yellow",
+        "required": false
+      },
+      {
+        "id": "wythers:cold_island",
+        "required": false
+      },
+      {
+        "id": "wythers:cool_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:cool_forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_snowy_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:fen",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_temperate_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:forested_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:giant_sequoia_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:huangshan_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:jade_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:larch_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:maple_mountains",
+        "required": false
+      },
+      {
+        "id": "wythers:old_growth_taiga_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:old_growth_taiga_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:pine_barrens",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_fen",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_peaks",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_thermal_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:taiga_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_island",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_rainforest_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:thermal_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:thermal_taiga_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:windswept_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_block/warped_log": [
+      "minecraft:warped_forest",
+      {
+        "id": "betternether:old_warped_woods",
+        "required": false
+      },
+      {
+        "id": "netherdescent:crimson_gardens",
+        "required": false
+      },
+      {
+        "id": "netherdescent:wailing_garth",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_dark_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_density/dense": [
+      {
+        "id": "#c:is_dense_vegetation",
+        "required": false
+      },
+      {
+        "id": "#c:is_dense_vegetation/overworld",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_density/sparse": [
+      "#cobblemon:is_arid",
+      "#cobblemon:is_grassland",
+      "#cobblemon:is_tundra",
+      {
+        "id": "#c:is_sparse_vegetation",
+        "required": false
+      },
+      {
+        "id": "#c:is_sparse_vegetation/overworld",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:marsh",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_feature/apricorns_dense": [
+      "#cobblemon:is_badlands",
+      "#cobblemon:is_desert",
+      "#cobblemon:is_forest",
+      "#cobblemon:is_jungle",
+      "#cobblemon:is_snowy_forest",
+      "#cobblemon:is_snowy_taiga",
+      "#cobblemon:is_taiga"
+    ],
+    "#cobblemon:has_feature/apricorns_normal": [
+      "#cobblemon:is_hills",
+      "#cobblemon:is_grassland",
+      "#cobblemon:is_shrubland",
+      "minecraft:sparse_jungle"
+    ],
+    "#cobblemon:has_feature/apricorns_sparse": [
+      "#cobblemon:is_tundra"
+    ],
+    "#cobblemon:has_feature/revival_herbs": [
+      "#cobblemon:is_lush"
+    ],
+    "#cobblemon:has_feature/saccharine_tree": [
+      "#cobblemon:has_block/birch_log",
+      "#cobblemon:is_floral",
+      "#cobblemon:is_magical",
+      "#cobblemon:is_taiga"
+    ],
+    "#cobblemon:has_ore/ore_dawn_stone_normal": [
+      "#cobblemon:is_peak",
+      "#cobblemon:is_sky"
+    ],
+    "#cobblemon:has_ore/ore_dawn_stone_rare": [
+      "#cobblemon:is_floral",
+      "#cobblemon:is_glacial",
+      "#cobblemon:is_hills"
+    ],
+    "#cobblemon:has_ore/ore_dusk_stone_normal": [
+      "#cobblemon:is_spooky",
+      "#cobblemon:is_snowy_taiga",
+      "#cobblemon:is_taiga"
+    ],
+    "#cobblemon:has_ore/ore_dusk_stone_rare": [
+      "#cobblemon:is_swamp"
+    ],
+    "#cobblemon:has_ore/ore_fire_stone_nether": [
+      "#minecraft:is_nether"
+    ],
+    "#cobblemon:has_ore/ore_fire_stone_normal": [
+      "#cobblemon:is_desert",
+      "#cobblemon:is_thermal",
+      "#cobblemon:is_volcanic"
+    ],
+    "#cobblemon:has_ore/ore_fire_stone_rare": [
+      "#cobblemon:is_sandy"
+    ],
+    "#cobblemon:has_ore/ore_ice_stone_normal": [
+      "#cobblemon:is_glacial",
+      "#cobblemon:is_snowy_forest",
+      "#cobblemon:is_snowy_taiga",
+      "#cobblemon:is_tundra"
+    ],
+    "#cobblemon:has_ore/ore_ice_stone_rare": [
+      "#cobblemon:is_freezing"
+    ],
+    "#cobblemon:has_ore/ore_leaf_stone_normal": [
+      "#cobblemon:is_forest",
+      "#cobblemon:is_jungle",
+      "#cobblemon:is_lush"
+    ],
+    "#cobblemon:has_ore/ore_leaf_stone_rare": [
+      "#cobblemon:is_swamp",
+      "#cobblemon:is_tropical_island"
+    ],
+    "#cobblemon:has_ore/ore_moon_stone_dripstone": [
+      "#cobblemon:is_dripstone"
+    ],
+    "#cobblemon:has_ore/ore_moon_stone_normal": [
+      "#cobblemon:is_dripstone",
+      "#cobblemon:is_snowy_taiga",
+      "#cobblemon:is_taiga",
+      "minecraft:mushroom_fields"
+    ],
+    "#cobblemon:has_ore/ore_moon_stone_rare": [
+      "#cobblemon:is_magical",
+      "#cobblemon:is_spooky"
+    ],
+    "#cobblemon:has_ore/ore_shiny_stone_normal": [
+      "#cobblemon:is_floral",
+      "#cobblemon:is_magical",
+      "#cobblemon:is_sky"
+    ],
+    "#cobblemon:has_ore/ore_shiny_stone_rare": [
+      "#cobblemon:is_island",
+      "#cobblemon:is_peak"
+    ],
+    "#cobblemon:has_ore/ore_sun_stone_normal": [
+      "#cobblemon:is_badlands",
+      "#cobblemon:is_dripstone",
+      "#cobblemon:is_grassland"
+    ],
+    "#cobblemon:has_ore/ore_sun_stone_rare": [
+      "#cobblemon:is_desert",
+      "#cobblemon:is_tropical_island"
+    ],
+    "#cobblemon:has_ore/ore_thunder_stone_normal": [
+      "#cobblemon:is_highlands",
+      "#cobblemon:is_hills"
+    ],
+    "#cobblemon:has_ore/ore_thunder_stone_rare": [
+      "#cobblemon:is_jungle",
+      "#cobblemon:is_plains"
+    ],
+    "#cobblemon:has_ore/ore_water_stone_normal": [
+      "#cobblemon:is_ocean",
+      "#cobblemon:is_freshwater"
+    ],
+    "#cobblemon:has_ore/ore_water_stone_rare": [
+      "#cobblemon:is_jungle",
+      "#cobblemon:is_thermal",
+      "#cobblemon:is_tropical_island"
+    ],
+    "#cobblemon:has_season/autumn": [
+      "#cobblemon:is_arid",
+      "#cobblemon:is_cold_ocean",
+      "#cobblemon:is_mountain",
+      "#cobblemon:is_mushroom",
+      "#cobblemon:is_taiga",
+      {
+        "id": "minecraft:dappled_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:aspen_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:bog",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:dead_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:dryland",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:fungal_jungle",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:maple_woods",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:pasture",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:prairie",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:pumpkin_patch",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:seasonal_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:seasonal_orchard",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:pumpkin_valley",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:autumnal_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:skylands_autumn",
+        "required": false
+      },
+      {
+        "id": "terralith:temperate_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_birch_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_flower_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_plains",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:forbidden_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:harvest_fields",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_season/spring": [
+      "#cobblemon:is_floral",
+      "#cobblemon:is_lukewarm_ocean",
+      "#cobblemon:is_magical",
+      "#cobblemon:is_plains",
+      {
+        "id": "#aether:is_aether",
+        "required": false
+      },
+      {
+        "id": "terralith:skylands_spring",
+        "required": false
+      },
+      {
+        "id": "the_bumblezone:floral_meadow",
+        "required": false
+      },
+      {
+        "id": "wythers:spring_flower_fields",
+        "required": false
+      },
+      {
+        "id": "wythers:spring_flower_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_season/summer": [
+      "#cobblemon:is_forest",
+      "#cobblemon:is_jungle",
+      "#cobblemon:is_lush",
+      "#cobblemon:is_warm_ocean",
+      "#cobblemon:is_swamp",
+      {
+        "id": "terralith:skylands_summer",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_season/winter": [
+      "#cobblemon:is_freezing",
+      {
+        "id": "terralith:skylands_winter",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_snowy_taiga",
+        "required": false
+      }
+    ],
+    "#cobblemon:has_structure/village_plains_pokecenter": [],
+    "#cobblemon:has_structure/village_plains_pokecenter_signtest": [],
+    "#cobblemon:is_arid": [
+      "#cobblemon:is_badlands",
+      "#cobblemon:is_desert",
+      "#cobblemon:is_savanna"
+    ],
+    "#cobblemon:is_badlands": [
+      "#minecraft:is_badlands",
+      {
+        "id": "#c:is_badlands",
+        "required": false
+      },
+      {
+        "id": "#clifftree:dry_badlands",
+        "required": false
+      },
+      {
+        "id": "terralith:ashen_savanna",
+        "required": false
+      },
+      {
+        "id": "terralith:red_oasis",
+        "required": false
+      },
+      {
+        "id": "terralith:warped_mesa",
+        "required": false
+      },
+      {
+        "id": "terralith:white_mesa",
+        "required": false
+      },
+      {
+        "id": "wythers:danakil_desert",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_bamboo": [
+      "minecraft:bamboo_jungle",
+      {
+        "id": "biomeswevegone:crag_gardens",
+        "required": false
+      },
+      {
+        "id": "wythers:bamboo_jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:bamboo_jungle_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:bamboo_jungle_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:bamboo_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:jade_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:maple_mountains",
+        "required": false
+      },
+      {
+        "id": "wythers:mushroom_island",
+        "required": false
+      },
+      {
+        "id": "wythers:sakura_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:sandy_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:sparse_bamboo_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:waterlily_swamp",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_beach": [
+      "#minecraft:is_beach",
+      {
+        "id": "biomesoplenty:dune_beach",
+        "required": false
+      },
+      {
+        "id": "wythers:guelta",
+        "required": false
+      },
+      {
+        "id": "wythers:sand_dunes",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_cave": [
+      "minecraft:dripstone_caves",
+      "minecraft:lush_caves",
+      {
+        "id": "minecraft:sulfur_caves",
+        "required": false
+      },
+      {
+        "id": "#c:is_cave",
+        "required": false
+      },
+      {
+        "id": "#c:is_underground",
+        "required": false
+      },
+      {
+        "id": "#clifftree:all_caves",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:glowing_grotto",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:spider_nest",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/andesite_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/desert_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/diorite_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/fungal_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/granite_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/infested_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/thermal_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/underground_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:calcite_caverns",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_dark_incursion",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_underground",
+        "required": false
+      },
+      {
+        "id": "wythers:fungous_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lichenous_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lichenous_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lush_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lush_fungous_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lush_shroom_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:mossy_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:mossy_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:mushroom_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:underground",
+        "required": false
+      },
+      {
+        "id": "wythers:volcanic_chamber",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_cherry_blossom": [
+      "minecraft:cherry_grove",
+      {
+        "id": "blooming_biosphere:snowy_cherry_grove",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:sakura_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:sakura_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:sakura_valley",
+        "required": false
+      },
+      {
+        "id": "wythers:sakura_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_coast": [
+      "minecraft:stony_shore",
+      "#cobblemon:is_beach",
+      {
+        "id": "#c:is_beach",
+        "required": false
+      },
+      {
+        "id": "#c:is_stony_shores",
+        "required": false
+      },
+      {
+        "id": "#clifftree:is_cliff",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:tidepools",
+        "required": false
+      },
+      {
+        "id": "terralith:basalt_cliffs",
+        "required": false
+      },
+      {
+        "id": "terralith:granite_cliffs",
+        "required": false
+      },
+      {
+        "id": "terralith:white_cliffs",
+        "required": false
+      },
+      {
+        "id": "wythers:calcite_coast",
+        "required": false
+      },
+      {
+        "id": "wythers:coastal_mangroves",
+        "required": false
+      },
+      {
+        "id": "wythers:cold_island",
+        "required": false
+      },
+      {
+        "id": "wythers:cold_stony_shore",
+        "required": false
+      },
+      {
+        "id": "wythers:deepslate_shore",
+        "required": false
+      },
+      {
+        "id": "wythers:frigid_island",
+        "required": false
+      },
+      {
+        "id": "wythers:frozen_island",
+        "required": false
+      },
+      {
+        "id": "wythers:gravelly_beach",
+        "required": false
+      },
+      {
+        "id": "wythers:icy_shore",
+        "required": false
+      },
+      {
+        "id": "wythers:mediterranean_island",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_island",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_island",
+        "required": false
+      },
+      {
+        "id": "wythers:warm_stony_shore",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_cold": [
+      "#cobblemon:is_cold_ocean",
+      "#cobblemon:is_freezing",
+      "#cobblemon:is_peak",
+      "#cobblemon:is_taiga",
+      "#cobblemon:is_tundra",
+      {
+        "id": "#c:is_cold",
+        "required": false
+      },
+      {
+        "id": "#c:is_cold/overworld",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:aspen_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:bog",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:cold_desert",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:dead_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:hot_springs",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:maple_woods",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:old_growth_dead_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:pumpkin_patch",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:seasonal_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:seasonal_orchard",
+        "required": false
+      },
+      {
+        "id": "clifftree:cold_caves",
+        "required": false
+      },
+      {
+        "id": "clifftree:cold_river",
+        "required": false
+      },
+      {
+        "id": "wythers:berry_bog",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_cold_and_temperate_ocean": [
+      "minecraft:cold_ocean",
+      "minecraft:deep_cold_ocean",
+      "minecraft:ocean",
+      "minecraft:deep_ocean",
+      {
+        "id": "clifftree:stone_ocean",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_cold_ocean": [
+      "minecraft:cold_ocean",
+      "minecraft:deep_cold_ocean"
+    ],
+    "#cobblemon:is_deep_dark": [
+      "minecraft:deep_dark",
+      {
+        "id": "terralith:cave/crystal_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/deep_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/frostfire_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/mantle_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/tuff_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_dark_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_dark_incursion",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_deep_ocean": [
+      "#minecraft:is_deep_ocean",
+      {
+        "id": "#c:is_deep_ocean",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_icy_ocean",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_desert": [
+      "minecraft:desert",
+      {
+        "id": "#c:is_desert",
+        "required": false
+      },
+      {
+        "id": "#clifftree:is_desert",
+        "required": false
+      },
+      {
+        "id": "#wythers:is_desert",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:lush_desert",
+        "required": false
+      },
+      {
+        "id": "clifftree:desert_cliff",
+        "required": false
+      },
+      {
+        "id": "darkerdepths:sandy_catacombs",
+        "required": false
+      },
+      {
+        "id": "terralith:ancient_sands",
+        "required": false
+      },
+      {
+        "id": "terralith:desert_canyon",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/desert_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:desert_oasis",
+        "required": false
+      },
+      {
+        "id": "terralith:desert_spires",
+        "required": false
+      },
+      {
+        "id": "terralith:lush_desert",
+        "required": false
+      },
+      {
+        "id": "terralith:red_oasis",
+        "required": false
+      },
+      {
+        "id": "terralith:sandstone_valley",
+        "required": false
+      },
+      {
+        "id": "wythers:badlands_desert",
+        "required": false
+      },
+      {
+        "id": "wythers:desert_island",
+        "required": false
+      },
+      {
+        "id": "wythers:kwongan_heath",
+        "required": false
+      },
+      {
+        "id": "wythers:outback_desert",
+        "required": false
+      },
+      {
+        "id": "wythers:red_desert",
+        "required": false
+      },
+      {
+        "id": "wythers:sandy_jungle",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_dripstone": [
+      "minecraft:dripstone_caves",
+      {
+        "id": "terralith:fractured_savanna",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:fungal_jungle",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:dead_sea",
+        "required": false
+      },
+      {
+        "id": "terralith:stony_spires",
+        "required": false
+      },
+      {
+        "id": "wythers:fungous_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lichenous_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lush_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lush_fungous_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:mossy_dripstone_caves",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_end": [
+      "#minecraft:is_end",
+      {
+        "id": "#c:is_end",
+        "required": false
+      },
+      {
+        "id": "endercon:end_border",
+        "required": false
+      },
+      {
+        "id": "endercon:end_hallows",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_floral": [
+      "minecraft:cherry_grove",
+      "minecraft:flower_forest",
+      "minecraft:meadow",
+      "minecraft:sunflower_plains",
+      "#cobblemon:is_cherry_blossom",
+      {
+        "id": "#c:is_floral",
+        "required": false
+      },
+      {
+        "id": "#c:flower_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:field",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:highland_moor",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:lavender_field",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:lavender_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:lush_savanna",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:mystic_grove",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:orchard",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:rose_fields",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:skyris_vale",
+        "required": false
+      },
+      {
+        "id": "terralith:blooming_plateau",
+        "required": false
+      },
+      {
+        "id": "terralith:blooming_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:cloud_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:lavender_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:lavender_valley",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_flower_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:flowering_pantanal",
+        "required": false
+      },
+      {
+        "id": "wythers:jacaranda_savanna",
+        "required": false
+      },
+      {
+        "id": "wythers:lapacho_plains",
+        "required": false
+      },
+      {
+        "id": "wythers:spring_flower_fields",
+        "required": false
+      },
+      {
+        "id": "wythers:spring_flower_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_forest": [
+      "#minecraft:is_forest",
+      "minecraft:cherry_grove",
+      {
+        "id": "#c:is_flower_forest",
+        "required": false
+      },
+      {
+        "id": "#c:is_forest",
+        "required": false
+      },
+      {
+        "id": "#c:tree/deciduous",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:lavender_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:maple_woods",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:mediterranean_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:mystic_grove",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:old_growth_woodland",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:ominous_woods",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:orchard",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:origin_valley",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:prairie",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:seasonal_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:seasonal_orchard",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:woodland",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:autumnal_forest",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:oak_woodland",
+        "required": false
+      },
+      {
+        "id": "terralith:alpha_islands",
+        "required": false
+      },
+      {
+        "id": "terralith:alpha_islands_winter",
+        "required": false
+      },
+      {
+        "id": "terralith:blooming_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:forested_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:lavender_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:lavender_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:mirage_isles",
+        "required": false
+      },
+      {
+        "id": "terralith:sakura_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:sakura_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:temperate_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:dry_tropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:birch_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:boreal_forest_red",
+        "required": false
+      },
+      {
+        "id": "wythers:boreal_forest_yellow",
+        "required": false
+      },
+      {
+        "id": "wythers:tangled_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_freezing": [
+      "minecraft:frozen_river",
+      "minecraft:jagged_peaks",
+      "minecraft:snowy_beach",
+      "minecraft:snowy_plains",
+      "minecraft:snowy_slopes",
+      "#cobblemon:is_frozen_ocean",
+      "#cobblemon:is_glacial",
+      "#cobblemon:is_snowy",
+      {
+        "id": "#c:snowy",
+        "required": false
+      },
+      {
+        "id": "clifftree:frozen_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:emerald_peaks",
+        "required": false
+      },
+      {
+        "id": "terralith:scarlet_mountains",
+        "required": false
+      },
+      {
+        "id": "terralith:skylands_winter",
+        "required": false
+      },
+      {
+        "id": "terralith:snowy_badlands",
+        "required": false
+      },
+      {
+        "id": "wythers:crimson_tundra",
+        "required": false
+      },
+      {
+        "id": "wythers:frozen_island",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_bog",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_peaks",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_tundra",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_freshwater": [
+      "#cobblemon:is_river",
+      "#cobblemon:is_swamp",
+      {
+        "id": "wythers:desert_lakes",
+        "required": false
+      },
+      {
+        "id": "wythers:guelta",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest_river",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_frozen_ocean": [
+      "minecraft:deep_frozen_ocean",
+      "minecraft:frozen_ocean",
+      {
+        "id": "terralith:frozen_cliffs",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_icy_ocean",
+        "required": false
+      },
+      {
+        "id": "wythers:icy_ocean",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_glacial": [
+      "minecraft:frozen_peaks",
+      "minecraft:ice_spikes",
+      {
+        "id": "#c:is_icy",
+        "required": false
+      },
+      {
+        "id": "clifftree:glacier_cliff",
+        "required": false
+      },
+      {
+        "id": "clifftree:glacier_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/frostfire_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:frozen_cliffs",
+        "required": false
+      },
+      {
+        "id": "terralith:glacial_chasm",
+        "required": false
+      },
+      {
+        "id": "wythers:glacial_cliffs",
+        "required": false
+      },
+      {
+        "id": "wythers:ice_cap",
+        "required": false
+      },
+      {
+        "id": "wythers:icy_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:frozen_island",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_grassland": [
+      "#cobblemon:is_plains",
+      "#cobblemon:is_savanna"
+    ],
+    "#cobblemon:is_highlands": [
+      "minecraft:meadow",
+      {
+        "id": "biomesoplenty:highland",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:highland_moor",
+        "required": false
+      },
+      {
+        "id": "terralith:alpine_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:arid_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:blooming_plateau",
+        "required": false
+      },
+      {
+        "id": "terralith:highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:bamboo_jungle_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_deanei_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:forested_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:huangshan_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:highland_tropical_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:jade_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:wistman_woods",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_hills": [
+      "#minecraft:is_hill",
+      "#cobblemon:is_highlands",
+      {
+        "id": "#c:is_hill",
+        "required": false
+      },
+      {
+        "id": "#c:is_mountain/slope",
+        "required": false
+      },
+      {
+        "id": "#c:is_windswept",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:jade_cliffs",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:mediterranean_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:blooming_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:forested_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:lavender_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:lush_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:moonlight_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:sakura_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:savanna_slopes",
+        "required": false
+      },
+      {
+        "id": "terralith:temperate_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:yosemite_lowlands",
+        "required": false
+      },
+      {
+        "id": "wythers:autumnal_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:ayers_rock",
+        "required": false
+      },
+      {
+        "id": "wythers:icy_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:old_growth_taiga_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:taiga_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_rainforest_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:thermal_taiga_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:windswept_jungle",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_island": [
+      "minecraft:mushroom_fields",
+      "#cobblemon:is_tropical_island",
+      {
+        "id": "biomeswevegone:lush_stacks",
+        "required": false
+      },
+      {
+        "id": "terralith:alpha_islands",
+        "required": false
+      },
+      {
+        "id": "terralith:alpha_islands_winter",
+        "required": false
+      },
+      {
+        "id": "terralith:mirage_isles",
+        "required": false
+      },
+      {
+        "id": "terralith:warped_mesa",
+        "required": false
+      },
+      {
+        "id": "wythers:cold_island",
+        "required": false
+      },
+      {
+        "id": "wythers:desert_island",
+        "required": false
+      },
+      {
+        "id": "wythers:frigid_island",
+        "required": false
+      },
+      {
+        "id": "wythers:frozen_island",
+        "required": false
+      },
+      {
+        "id": "wythers:jungle_island",
+        "required": false
+      },
+      {
+        "id": "wythers:mediterranean_island",
+        "required": false
+      },
+      {
+        "id": "wythers:mediterranean_island_thermal_springs",
+        "required": false
+      },
+      {
+        "id": "wythers:mushroom_island",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_island",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_island",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_jungle": [
+      "#minecraft:is_jungle",
+      {
+        "id": "#c:is_jungle",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/underground_jungle",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:floodplain",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:rainforest",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:rainforest",
+        "required": false
+      },
+      {
+        "id": "clifftree:tropical_river",
+        "required": false
+      },
+      {
+        "id": "wythers:dripleaf_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_deanei_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:highland_tropical_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:humid_tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:jungle_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:subtropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:subtropical_forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:subtropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_island",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_rainforest",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_lukewarm_and_temperate_ocean": [
+      "minecraft:deep_lukewarm_ocean",
+      "minecraft:lukewarm_ocean",
+      "minecraft:ocean",
+      "minecraft:deep_ocean",
+      {
+        "id": "wythers:tropical_beach",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_island",
+        "required": false
+      },
+      {
+        "id": "wythers:warm_stony_shore",
+        "required": false
+      },
+      {
+        "id": "clifftree:stone_ocean",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_lukewarm_ocean": [
+      "minecraft:deep_lukewarm_ocean",
+      "minecraft:lukewarm_ocean",
+      {
+        "id": "wythers:tropical_beach",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_island",
+        "required": false
+      },
+      {
+        "id": "wythers:warm_stony_shore",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_lush": [
+      "minecraft:lush_caves",
+      {
+        "id": "#c:is_lush",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:lush_stacks",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/fungal_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/underground_jungle",
+        "required": false
+      },
+      {
+        "id": "wythers:dripleaf_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:lichenous_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lichenous_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lush_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lush_fungous_dripstone_caves",
+        "required": false
+      },
+      {
+        "id": "wythers:lush_shroom_caves",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_magical": [
+      "minecraft:dark_forest",
+      {
+        "id": "#c:is_magical",
+        "required": false
+      },
+      {
+        "id": "#wythers:is_dark_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:aspen_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:mystic_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:amethyst_canyon",
+        "required": false
+      },
+      {
+        "id": "terralith:amethyst_rainforest",
+        "required": false
+      },
+      {
+        "id": "terralith:mirage_isles",
+        "required": false
+      },
+      {
+        "id": "terralith:moonlight_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:moonlight_valley",
+        "required": false
+      },
+      {
+        "id": "wythers:lantern_river",
+        "required": false
+      },
+      {
+        "id": "wythers:mushroom_island",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_thermal_taiga",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_mirage_island": [
+      {
+        "id": "terralith:mirage_isles",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_mountain": [
+      "#minecraft:is_mountain",
+      "#cobblemon:is_hills",
+      {
+        "id": "#c:is_mountain",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:crag",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:snowy_cherry_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:stony_spires",
+        "required": false
+      },
+      {
+        "id": "terralith:volcanic_peaks",
+        "required": false
+      },
+      {
+        "id": "terralith:windswept_spires",
+        "required": false
+      },
+      {
+        "id": "terralith:yosemite_cliffs",
+        "required": false
+      },
+      {
+        "id": "wythers:tibesti_mountains",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_volcano",
+        "required": false
+      },
+      {
+        "id": "wythers:tsingy_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:volcano",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_mushroom": [
+      "minecraft:dark_forest",
+      "minecraft:mushroom_fields",
+      {
+        "id": "#c:is_mushroom",
+        "required": false
+      },
+      {
+        "id": "#c:is_mushroom_island",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/fungal_caves",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:fungal_jungle",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:glowing_grotto",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:mystic_grove",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:rainforest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:forgotten_forest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:tropical_rainforest",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:weeping_witch_forest",
+        "required": false
+      },
+      {
+        "id": "darkerdepths:glowshroom_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:mirage_isles",
+        "required": false
+      },
+      {
+        "id": "wythers:ancient_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_dark_incursion",
+        "required": false
+      },
+      {
+        "id": "wythers:forbidden_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:mushroom_island",
+        "required": false
+      },
+      {
+        "id": "wythers:phantasmal_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:phantasmal_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_ocean": [
+      "#minecraft:is_ocean",
+      "#cobblemon:is_cold_ocean",
+      "#cobblemon:is_deep_ocean",
+      "#cobblemon:is_frozen_ocean",
+      "#cobblemon:is_lukewarm_ocean",
+      "#cobblemon:is_temperate_ocean",
+      "#cobblemon:is_warm_ocean",
+      {
+        "id": "#c:is_ocean",
+        "required": false
+      },
+      {
+        "id": "clifftree:stone_ocean",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_overworld": [
+      "#minecraft:is_overworld",
+      {
+        "id": "#c:is_overworld",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_peak": [
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:snowy_slopes",
+      "minecraft:stony_peaks",
+      {
+        "id": "#c:is_mountain/peak",
+        "required": false
+      },
+      {
+        "id": "terralith:emerald_peaks",
+        "required": false
+      },
+      {
+        "id": "terralith:rocky_mountains",
+        "required": false
+      },
+      {
+        "id": "terralith:scarlet_mountains",
+        "required": false
+      },
+      {
+        "id": "terralith:windswept_spires",
+        "required": false
+      },
+      {
+        "id": "wythers:andesite_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:aspen_crags",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_plains": [
+      "minecraft:plains",
+      "minecraft:sunflower_plains",
+      "#cobblemon:is_highlands",
+      {
+        "id": "#c:is_plains",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:clover_patch",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:field",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:fir_clearing",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:grassland",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:lavender_field",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:marsh",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:orchard",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:pasture",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:prairie",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:seasonal_orchard",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:chaparral",
+        "required": false
+      },
+      {
+        "id": "clifftree:sparse_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:brushland",
+        "required": false
+      },
+      {
+        "id": "terralith:steppe",
+        "required": false
+      },
+      {
+        "id": "terralith:valley_clearing",
+        "required": false
+      },
+      {
+        "id": "wythers:berry_bog",
+        "required": false
+      },
+      {
+        "id": "wythers:cool_forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:dry_tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:spring_flower_fields",
+        "required": false
+      },
+      {
+        "id": "wythers:subtropical_forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_grassland",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_plateau": [
+      "minecraft:savanna_plateau",
+      {
+        "id": "#c:is_plateau",
+        "required": false
+      },
+      {
+        "id": "wythers:ayers_rock",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_river": [
+      "#minecraft:is_river",
+      {
+        "id": "#c:is_river",
+        "required": false
+      },
+      {
+        "id": "terralith:warm_river",
+        "required": false
+      },
+      {
+        "id": "wythers:guelta",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest_river",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_sandy": [
+      "#cobblemon:is_badlands",
+      "#cobblemon:is_desert",
+      {
+        "id": "#c:is_sandy",
+        "required": false
+      },
+      {
+        "id": "clifftree:warm_river",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_savanna": [
+      "#minecraft:is_savanna",
+      {
+        "id": "#c:is_savanna",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:lush_desert",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:lush_savanna",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:chaparral",
+        "required": false
+      },
+      {
+        "id": "clifftree:oasis",
+        "required": false
+      },
+      {
+        "id": "clifftree:shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:arid_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:ashen_savanna",
+        "required": false
+      },
+      {
+        "id": "terralith:brushland",
+        "required": false
+      },
+      {
+        "id": "terralith:desert_oasis",
+        "required": false
+      },
+      {
+        "id": "terralith:fractured_savanna",
+        "required": false
+      },
+      {
+        "id": "terralith:hot_shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:red_oasis",
+        "required": false
+      },
+      {
+        "id": "terralith:savanna_badlands",
+        "required": false
+      },
+      {
+        "id": "terralith:savanna_slopes",
+        "required": false
+      },
+      {
+        "id": "terralith:shrubland",
+        "required": false
+      },
+      {
+        "id": "wythers:granite_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_shrubland": [
+      {
+        "id": "biomesoplenty:bog",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:dryland",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:field",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:fungal_jungle",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:lush_desert",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:mediterranean_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:pumpkin_patch",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:scrubland",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:shrubland",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:rocky_shrubland",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:firecracker_chaparral",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:sierra_badlands",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:chaparral",
+        "required": false
+      },
+      {
+        "id": "clifftree:shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:alpine_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:arid_highlands",
+        "required": false
+      },
+      {
+        "id": "terralith:brushland",
+        "required": false
+      },
+      {
+        "id": "terralith:cold_shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:hot_shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:rocky_shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:shrubland",
+        "required": false
+      },
+      {
+        "id": "wythers:berry_bog",
+        "required": false
+      },
+      {
+        "id": "wythers:chaparral",
+        "required": false
+      },
+      {
+        "id": "wythers:crimson_tundra",
+        "required": false
+      },
+      {
+        "id": "wythers:dry_tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:eucalyptus_salubris_woodland",
+        "required": false
+      },
+      {
+        "id": "wythers:forest_edge",
+        "required": false
+      },
+      {
+        "id": "wythers:kwongan_heath",
+        "required": false
+      },
+      {
+        "id": "wythers:mediterranean_island",
+        "required": false
+      },
+      {
+        "id": "wythers:outback",
+        "required": false
+      },
+      {
+        "id": "wythers:scrub_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:scrubland",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_grassland",
+        "required": false
+      },
+      {
+        "id": "wythers:tundra",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_sky": [
+      {
+        "id": "terralith:skylands_autumn",
+        "required": false
+      },
+      {
+        "id": "terralith:skylands_spring",
+        "required": false
+      },
+      {
+        "id": "terralith:skylands_summer",
+        "required": false
+      },
+      {
+        "id": "terralith:skylands_winter",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_snowy": [
+      "minecraft:jagged_peaks",
+      "minecraft:snowy_beach",
+      "minecraft:snowy_plains",
+      "minecraft:snowy_slopes",
+      "#cobblemon:is_glacial",
+      "#cobblemon:is_snowy_forest",
+      "#cobblemon:is_snowy_taiga",
+      {
+        "id": "#c:is_snowy",
+        "required": false
+      },
+      {
+        "id": "clifftree:bog",
+        "required": false
+      },
+      {
+        "id": "clifftree:snowy_diorite_shore",
+        "required": false
+      },
+      {
+        "id": "clifftree:tundra",
+        "required": false
+      },
+      {
+        "id": "terralith:emerald_peaks",
+        "required": false
+      },
+      {
+        "id": "terralith:scarlet_mountains",
+        "required": false
+      },
+      {
+        "id": "terralith:skylands_winter",
+        "required": false
+      },
+      {
+        "id": "terralith:snowy_badlands",
+        "required": false
+      },
+      {
+        "id": "wythers:crimson_tundra",
+        "required": false
+      },
+      {
+        "id": "wythers:frozen_island",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_bog",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_canyon",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_peaks",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_tundra",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_snowy_forest": [
+      {
+        "id": "biomesoplenty:auroral_garden",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:muskeg",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:snowy_maple_woods",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:snowy_cherry_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:alpha_islands_winter",
+        "required": false
+      },
+      {
+        "id": "terralith:ice_marsh",
+        "required": false
+      },
+      {
+        "id": "terralith:siberian_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:snowy_cherry_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:snowy_maple_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:huangshan_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:jade_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_fen",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_snowy_plains": [
+      "minecraft:snowy_plains",
+      {
+        "id": "clifftree:bog",
+        "required": false
+      },
+      {
+        "id": "clifftree:tundra",
+        "required": false
+      },
+      {
+        "id": "terralith:skylands_winter",
+        "required": false
+      },
+      {
+        "id": "wythers:crimson_tundra",
+        "required": false
+      },
+      {
+        "id": "wythers:frozen_island",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_bog",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_tundra",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_snowy_taiga": [
+      "minecraft:grove",
+      "minecraft:snowy_taiga",
+      {
+        "id": "biomesoplenty:snowy_coniferous_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:snowy_fir_clearing",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:snowy_maple_woods",
+        "required": false
+      },
+      {
+        "id": "clifftree:snowy_old_growth_taiga",
+        "required": false
+      },
+      {
+        "id": "terralith:alpine_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:cold_shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:siberian_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:snowy_maple_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:snowy_shield",
+        "required": false
+      },
+      {
+        "id": "terralith:wintry_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:wintry_lowlands",
+        "required": false
+      },
+      {
+        "id": "wythers:cold_island",
+        "required": false
+      },
+      {
+        "id": "wythers:deep_snowy_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_thermal_taiga",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_spooky": [
+      "minecraft:dark_forest",
+      {
+        "id": "minecraft:pale_garden",
+        "required": false
+      },
+      {
+        "id": "#c:is_spooky",
+        "required": false
+      },
+      {
+        "id": "#wythers:is_dark_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:ominous_woods",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:ebony_woods",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:overgrowth_woodlands",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:pale_bog",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:weeping_witch_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:ancient_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:tangled_forest",
+        "required": false
+      },
+      {
+        "id": "wythers:twilight_meadow",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_stony_beach": [
+      "#minecraft:is_beach",
+      {
+        "id": "#c:is_stony_shores",
+        "required": false
+      },
+      {
+        "id": "minecraft:stony_shore",
+        "required": false
+      },
+      {
+        "id": "wythers:warm_stony_shore",
+        "required": false
+      },
+      {
+        "id": "wythers:gravelly_beach",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_swamp": [
+      "minecraft:mangrove_swamp",
+      "minecraft:swamp",
+      {
+        "id": "#c:is_swamp",
+        "required": false
+      },
+      {
+        "id": "#clifftree:is_swamp",
+        "required": false
+      },
+      {
+        "id": "#wythers:is_swamp",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:bayou",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:bog",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:floodplain",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:marsh",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:wetland",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:marsh",
+        "required": false
+      },
+      {
+        "id": "terralith:ice_marsh",
+        "required": false
+      },
+      {
+        "id": "terralith:orchid_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:billabong",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_taiga": [
+      "#minecraft:is_taiga",
+      "#cobblemon:is_snowy_taiga",
+      {
+        "id": "#c:is_taiga",
+        "required": false
+      },
+      {
+        "id": "#c:tree/coniferous",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:coniferous_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:dead_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:fir_clearing",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:forested_field",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:jade_cliffs",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:mediterranean_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:redwood_forest",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:wetland",
+        "required": false
+      },
+      {
+        "id": "blooming_biosphere:autumnal_forest",
+        "required": false
+      },
+      {
+        "id": "clifftree:cold_river",
+        "required": false
+      },
+      {
+        "id": "terralith:bryce_canyon",
+        "required": false
+      },
+      {
+        "id": "terralith:cloud_forest",
+        "required": false
+      },
+      {
+        "id": "terralith:haze_mountain",
+        "required": false
+      },
+      {
+        "id": "terralith:ice_marsh",
+        "required": false
+      },
+      {
+        "id": "terralith:moonlight_grove",
+        "required": false
+      },
+      {
+        "id": "terralith:moonlight_valley",
+        "required": false
+      },
+      {
+        "id": "terralith:shield",
+        "required": false
+      },
+      {
+        "id": "terralith:siberian_taiga",
+        "required": false
+      },
+      {
+        "id": "terralith:yellowstone",
+        "required": false
+      },
+      {
+        "id": "terralith:yosemite_lowlands",
+        "required": false
+      },
+      {
+        "id": "wythers:ancient_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:birch_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:boreal_forest_red",
+        "required": false
+      },
+      {
+        "id": "wythers:boreal_forest_yellow",
+        "required": false
+      },
+      {
+        "id": "wythers:fen",
+        "required": false
+      },
+      {
+        "id": "wythers:flooded_temperate_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:forested_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:huangshan_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:jade_highlands",
+        "required": false
+      },
+      {
+        "id": "wythers:larch_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:old_growth_taiga_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:old_growth_taiga_swamp",
+        "required": false
+      },
+      {
+        "id": "wythers:pine_barrens",
+        "required": false
+      },
+      {
+        "id": "wythers:taiga_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_rainforest",
+        "required": false
+      },
+      {
+        "id": "wythers:temperate_rainforest_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:thermal_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:thermal_taiga_crags",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_temperate": [
+      "#cobblemon:is_forest",
+      "#cobblemon:is_plains"
+    ],
+    "#cobblemon:is_temperate_ocean": [
+      "minecraft:ocean",
+      "minecraft:deep_ocean",
+      {
+        "id": "clifftree:stone_ocean",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_thermal": [
+      {
+        "id": "minecraft:sulfur_caves",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:hot_springs",
+        "required": false
+      },
+      {
+        "id": "clifftree:inferno",
+        "required": false
+      },
+      {
+        "id": "terralith:caldera",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/thermal_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:yellowstone",
+        "required": false
+      },
+      {
+        "id": "wythers:calcite_caverns",
+        "required": false
+      },
+      {
+        "id": "wythers:mediterranean_island_thermal_springs",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_thermal_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:thermal_taiga_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:thermal_taiga",
+        "required": false
+      },
+      {
+        "id": "wythers:tibesti_mountains",
+        "required": false
+      },
+      {
+        "id": "wythers:danakil_desert",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_tropical_island": [
+      {
+        "id": "biomesoplenty:tropics",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_beach",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_island",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_volcano",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_tundra": [
+      "minecraft:ice_spikes",
+      "minecraft:snowy_plains",
+      {
+        "id": "#c:is_snowy_plains",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:cold_desert",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:muskeg",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:snowy_fir_clearing",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:tundra",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:crimson_tundra",
+        "required": false
+      },
+      {
+        "id": "clifftree:bog",
+        "required": false
+      },
+      {
+        "id": "clifftree:tundra",
+        "required": false
+      },
+      {
+        "id": "terralith:cold_shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:gravel_desert",
+        "required": false
+      },
+      {
+        "id": "terralith:rocky_shrubland",
+        "required": false
+      },
+      {
+        "id": "terralith:snowy_badlands",
+        "required": false
+      },
+      {
+        "id": "terralith:yellowstone",
+        "required": false
+      },
+      {
+        "id": "wythers:crimson_tundra",
+        "required": false
+      },
+      {
+        "id": "wythers:frigid_island",
+        "required": false
+      },
+      {
+        "id": "wythers:ice_cap",
+        "required": false
+      },
+      {
+        "id": "wythers:icy_crags",
+        "required": false
+      },
+      {
+        "id": "wythers:snowy_tundra",
+        "required": false
+      },
+      {
+        "id": "wythers:tundra",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_volcanic": [
+      {
+        "id": "biomesoplenty:volcanic_plains",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:volcano",
+        "required": false
+      },
+      {
+        "id": "darkerdepths:molten_cavern",
+        "required": false
+      },
+      {
+        "id": "terralith:cave/mantle_caves",
+        "required": false
+      },
+      {
+        "id": "terralith:volcanic_crater",
+        "required": false
+      },
+      {
+        "id": "terralith:volcanic_peaks",
+        "required": false
+      },
+      {
+        "id": "wythers:icy_volcano",
+        "required": false
+      },
+      {
+        "id": "wythers:tropical_volcano",
+        "required": false
+      },
+      {
+        "id": "wythers:volcano",
+        "required": false
+      },
+      {
+        "id": "wythers:volcanic_chamber",
+        "required": false
+      },
+      {
+        "id": "wythers:volcanic_crater",
+        "required": false
+      }
+    ],
+    "#cobblemon:is_warm_ocean": [
+      "minecraft:warm_ocean",
+      {
+        "id": "blooming_biosphere:tidepools",
+        "required": false
+      },
+      {
+        "id": "biomeswevegone:lush_stacks",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_basalt": [
+      "minecraft:basalt_deltas",
+      {
+        "id": "betternether:flooded_deltas",
+        "required": false
+      },
+      {
+        "id": "cinderscapes:blackstone_shales",
+        "required": false
+      },
+      {
+        "id": "incendium:ash_barrens",
+        "required": false
+      },
+      {
+        "id": "incendium:volcanic_deltas",
+        "required": false
+      },
+      {
+        "id": "incendium:withered_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_crimson": [
+      "minecraft:crimson_forest",
+      {
+        "id": "betternether:crimson_glowing_woods",
+        "required": false
+      },
+      {
+        "id": "betternether:crimson_pinewood",
+        "required": false
+      },
+      {
+        "id": "betternether:nether_swampland",
+        "required": false
+      },
+      {
+        "id": "betternether:nether_swampland_terraces",
+        "required": false
+      },
+      {
+        "id": "netherdescent:crimson_gardens",
+        "required": false
+      },
+      {
+        "id": "gardens_of_the_dead:whistling_woods",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_desert": [
+      "minecraft:soul_sand_valley",
+      {
+        "id": "betternether:gravel_desert",
+        "required": false
+      },
+      {
+        "id": "betternether:soul_plain",
+        "required": false
+      },
+      {
+        "id": "incendium:infernal_dunes",
+        "required": false
+      },
+      {
+        "id": "incendium:weeping_valley",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_forest": [
+      {
+        "id": "betternether:nether_jungle",
+        "required": false
+      },
+      {
+        "id": "betternether:nether_swampland",
+        "required": false
+      },
+      {
+        "id": "betternether:nether_swampland_terraces",
+        "required": false
+      },
+      {
+        "id": "betternether:old_swampland",
+        "required": false
+      },
+      {
+        "id": "betternether:upside_down_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_frozen": [],
+    "#cobblemon:nether/is_fungus": [
+      "minecraft:crimson_forest",
+      "minecraft:warped_forest",
+      {
+        "id": "betternether:crimson_glowing_woods",
+        "required": false
+      },
+      {
+        "id": "betternether:crimson_pinewood",
+        "required": false
+      },
+      {
+        "id": "betternether:nether_mushroom_forest",
+        "required": false
+      },
+      {
+        "id": "betternether:nether_mushroom_forest_edge",
+        "required": false
+      },
+      {
+        "id": "betternether:old_fungiwoods",
+        "required": false
+      },
+      {
+        "id": "betternether:old_warped_woods",
+        "required": false
+      },
+      {
+        "id": "netherdescent:crimson_gardens",
+        "required": false
+      },
+      {
+        "id": "netherdescent:embur_bog",
+        "required": false
+      },
+      {
+        "id": "netherdescent:wailing_garth",
+        "required": false
+      },
+      {
+        "id": "cinderscapes:luminous_grove",
+        "required": false
+      },
+      {
+        "id": "gardens_of_the_dead:whistling_woods",
+        "required": false
+      },
+      {
+        "id": "gardens_of_the_dead:soulblight_forest",
+        "required": false
+      },
+      {
+        "id": "incendium:inverted_forest",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_mountain": [
+      "minecraft:basalt_deltas",
+      {
+        "id": "incendium:volcanic_deltas",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_overgrowth": [
+      {
+        "id": "betternether:bone_reef",
+        "required": false
+      },
+      {
+        "id": "betternether:nether_grasslands",
+        "required": false
+      },
+      {
+        "id": "betternether:soul_plain",
+        "required": false
+      },
+      {
+        "id": "betternether:sulfuric_bone_reef",
+        "required": false
+      },
+      {
+        "id": "betternether:upside_down_forest",
+        "required": false
+      },
+      {
+        "id": "betternether:upside_down_forest_cleared",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:overgrowth",
+        "required": false
+      },
+      {
+        "id": "netherdescent:sythian_torrids",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_quartz": [
+      {
+        "id": "cinderscapes:quartz_cavern",
+        "required": false
+      },
+      {
+        "id": "incendium:quartz_flats",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_soul_fire": [
+      "minecraft:soul_sand_valley",
+      {
+        "id": "incendium:quartz_flats",
+        "required": false
+      },
+      {
+        "id": "incendium:weeping_valley",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_soul_sand": [
+      "minecraft:soul_sand_valley",
+      {
+        "id": "betternether:soul_plain",
+        "required": false
+      },
+      {
+        "id": "betternether:nether_grasslands",
+        "required": false
+      },
+      {
+        "id": "betternether:nether_swampland",
+        "required": false
+      },
+      {
+        "id": "betternether:nether_swampland_terraces",
+        "required": false
+      },
+      {
+        "id": "betternether:old_swampland",
+        "required": false
+      },
+      {
+        "id": "betternether:poor_nether_grasslands",
+        "required": false
+      },
+      {
+        "id": "betternether:wart_forest",
+        "required": false
+      },
+      {
+        "id": "betternether:wart_forest_edge",
+        "required": false
+      },
+      {
+        "id": "netherdescent:wailing_garth",
+        "required": false
+      },
+      {
+        "id": "cinderscapes:ashy_shoals",
+        "required": false
+      },
+      {
+        "id": "cinderscapes:blackstone_shales",
+        "required": false
+      },
+      {
+        "id": "gardens_of_the_dead:soulblight_forest",
+        "required": false
+      },
+      {
+        "id": "incendium:weeping_valley",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_toxic": [
+      {
+        "id": "biomesoplenty:erupting_inferno",
+        "required": false
+      },
+      {
+        "id": "netherdescent:wailing_garth",
+        "required": false
+      },
+      {
+        "id": "incendium:toxic_heap",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_warped": [
+      "minecraft:warped_forest",
+      {
+        "id": "betternether:nether_jungle",
+        "required": false
+      },
+      {
+        "id": "betternether:old_warped_woods",
+        "required": false
+      },
+      {
+        "id": "netherdescent:wailing_garth",
+        "required": false
+      }
+    ],
+    "#cobblemon:nether/is_wasteland": [
+      "minecraft:nether_wastes",
+      {
+        "id": "betternether:magma_land",
+        "required": false
+      },
+      {
+        "id": "betternether:nether_grasslands",
+        "required": false
+      },
+      {
+        "id": "betternether:poor_nether_grasslands",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:crystalline_chasm",
+        "required": false
+      },
+      {
+        "id": "biomesoplenty:erupting_inferno",
+        "required": false
+      },
+      {
+        "id": "cinderscapes:ashy_shoals",
+        "required": false
+      },
+      {
+        "id": "cinderscapes:quartz_cavern",
+        "required": false
+      },
+      {
+        "id": "incendium:ash_barrens",
+        "required": false
+      },
+      {
+        "id": "incendium:toxic_heap",
+        "required": false
+      }
+    ],
+    "#cobblemon:space/is_fiery": [
+      {
+        "id": "#stellaris:mercury_biomes",
+        "required": false
+      },
+      {
+        "id": "space:mercury_hotspot",
+        "required": false
+      },
+      {
+        "id": "space:mercury_plains",
+        "required": false
+      },
+      {
+        "id": "space:venus_highlands",
+        "required": false
+      },
+      {
+        "id": "space:venus_lava_caves",
+        "required": false
+      },
+      {
+        "id": "space:venus_lowlands",
+        "required": false
+      },
+      {
+        "id": "space:venus_midlands",
+        "required": false
+      },
+      {
+        "id": "space:venus_volcanic_plains",
+        "required": false
+      },
+      {
+        "id": "stellaris:infernal_venus_barrens",
+        "required": false
+      }
+    ],
+    "#cobblemon:space/is_icy": [
+      {
+        "id": "#space:ice_craters",
+        "required": false
+      },
+      {
+        "id": "stellaris:mars_ice_spikes",
+        "required": false
+      }
+    ],
+    "#cobblemon:space/is_mars": [
+      {
+        "id": "#stellaris:mars_biomes",
+        "required": false
+      },
+      {
+        "id": "#stellaris:mars_biomes",
+        "required": false
+      },
+      {
+        "id": "#stellaris:mars_biomes",
+        "required": false
+      },
+      {
+        "id": "space:mars_dripstone",
+        "required": false
+      },
+      {
+        "id": "space:mars_highlands",
+        "required": false
+      },
+      {
+        "id": "space:mars_ice",
+        "required": false
+      },
+      {
+        "id": "space:mars_lowlands",
+        "required": false
+      },
+      {
+        "id": "space:mars_lush_caves",
+        "required": false
+      },
+      {
+        "id": "space:mars_midlands",
+        "required": false
+      }
+    ],
+    "#cobblemon:space/is_mercury": [
+      {
+        "id": "#stellaris:mercury_biomes",
+        "required": false
+      },
+      {
+        "id": "space:mercury_hotspot",
+        "required": false
+      },
+      {
+        "id": "space:mercury_ice",
+        "required": false
+      },
+      {
+        "id": "space:mercury_plains",
+        "required": false
+      }
+    ],
+    "#cobblemon:space/is_moon": [
+      {
+        "id": "#stellaris:moon_biomes",
+        "required": false
+      },
+      {
+        "id": "space:moon_highlands",
+        "required": false
+      },
+      {
+        "id": "space:moon_ice",
+        "required": false
+      },
+      {
+        "id": "space:moon_lowlands",
+        "required": false
+      },
+      {
+        "id": "space:moon_midlands",
+        "required": false
+      },
+      {
+        "id": "space:moon_rocks",
+        "required": false
+      },
+      {
+        "id": "swe:moon",
+        "required": false
+      }
+    ],
+    "#cobblemon:space/is_space": [
+      {
+        "id": "#stellaris:mars_biomes",
+        "required": false
+      },
+      {
+        "id": "#stellaris:mercury_biomes",
+        "required": false
+      },
+      {
+        "id": "#stellaris:moon_biomes",
+        "required": false
+      },
+      {
+        "id": "#stellaris:venus_biomes",
+        "required": false
+      },
+      {
+        "id": "space:mars_dripstone",
+        "required": false
+      },
+      {
+        "id": "space:mars_highlands",
+        "required": false
+      },
+      {
+        "id": "space:mars_ice",
+        "required": false
+      },
+      {
+        "id": "space:mars_lowlands",
+        "required": false
+      },
+      {
+        "id": "space:mars_lush_caves",
+        "required": false
+      },
+      {
+        "id": "space:mars_midlands",
+        "required": false
+      },
+      {
+        "id": "space:mercury_hotspot",
+        "required": false
+      },
+      {
+        "id": "space:mercury_ice",
+        "required": false
+      },
+      {
+        "id": "space:mercury_plains",
+        "required": false
+      },
+      {
+        "id": "space:moon_highlands",
+        "required": false
+      },
+      {
+        "id": "space:moon_ice",
+        "required": false
+      },
+      {
+        "id": "space:moon_lowlands",
+        "required": false
+      },
+      {
+        "id": "space:moon_midlands",
+        "required": false
+      },
+      {
+        "id": "space:moon_rocks",
+        "required": false
+      },
+      {
+        "id": "swe:moon",
+        "required": false
+      },
+      {
+        "id": "space:space",
+        "required": false
+      },
+      {
+        "id": "space:venus_highlands",
+        "required": false
+      },
+      {
+        "id": "space:venus_lava_caves",
+        "required": false
+      },
+      {
+        "id": "space:venus_lowlands",
+        "required": false
+      },
+      {
+        "id": "space:venus_midlands",
+        "required": false
+      },
+      {
+        "id": "space:venus_plankton_bloom",
+        "required": false
+      },
+      {
+        "id": "space:venus_sky",
+        "required": false
+      },
+      {
+        "id": "space:venus_volcanic_plains",
+        "required": false
+      }
+    ],
+    "#cobblemon:space/is_venus": [
+      {
+        "id": "#stellaris:venus_biomes",
+        "required": false
+      },
+      {
+        "id": "space:venus_highlands",
+        "required": false
+      },
+      {
+        "id": "space:venus_lava_caves",
+        "required": false
+      },
+      {
+        "id": "space:venus_lowlands",
+        "required": false
+      },
+      {
+        "id": "space:venus_midlands",
+        "required": false
+      },
+      {
+        "id": "space:venus_plankton_bloom",
+        "required": false
+      },
+      {
+        "id": "space:venus_sky",
+        "required": false
+      },
+      {
+        "id": "space:venus_volcanic_plains",
+        "required": false
+      }
+    ],
+    "#minecraft:allows_surface_slime_spawns": [
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "#minecraft:allows_tropical_fish_spawns_at_any_height": [
+      "minecraft:lush_caves"
+    ],
+    "#minecraft:has_closer_water_fog": [
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "#minecraft:has_structure/ancient_city": [
+      "minecraft:deep_dark"
+    ],
+    "#minecraft:has_structure/bastion_remnant": [
+      "minecraft:crimson_forest",
+      "minecraft:nether_wastes",
+      "minecraft:soul_sand_valley",
+      "minecraft:warped_forest"
+    ],
+    "#minecraft:has_structure/buried_treasure": [
+      "#minecraft:is_beach"
+    ],
+    "#minecraft:has_structure/desert_pyramid": [
+      "minecraft:desert"
+    ],
+    "#minecraft:has_structure/end_city": [
+      "minecraft:end_highlands",
+      "minecraft:end_midlands"
+    ],
+    "#minecraft:has_structure/igloo": [
+      "minecraft:snowy_taiga",
+      "minecraft:snowy_plains",
+      "minecraft:snowy_slopes"
+    ],
+    "#minecraft:has_structure/jungle_temple": [
+      "minecraft:bamboo_jungle",
+      "minecraft:jungle"
+    ],
+    "#minecraft:has_structure/mineshaft": [
+      "#minecraft:is_ocean",
+      "#minecraft:is_river",
+      "#minecraft:is_beach",
+      "#minecraft:is_mountain",
+      "#minecraft:is_hill",
+      "#minecraft:is_taiga",
+      "#minecraft:is_jungle",
+      "#minecraft:is_forest",
+      "minecraft:stony_shore",
+      "minecraft:mushroom_fields",
+      "minecraft:ice_spikes",
+      "minecraft:windswept_savanna",
+      "minecraft:desert",
+      "minecraft:savanna",
+      "minecraft:snowy_plains",
+      "minecraft:plains",
+      "minecraft:sunflower_plains",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp",
+      "minecraft:savanna_plateau",
+      "minecraft:dripstone_caves",
+      "minecraft:lush_caves"
+    ],
+    "#minecraft:has_structure/mineshaft_mesa": [
+      "#minecraft:is_badlands"
+    ],
+    "#minecraft:has_structure/nether_fortress": [
+      "#minecraft:is_nether"
+    ],
+    "#minecraft:has_structure/nether_fossil": [
+      "minecraft:soul_sand_valley"
+    ],
+    "#minecraft:has_structure/ocean_monument": [
+      "#minecraft:is_deep_ocean"
+    ],
+    "#minecraft:has_structure/ocean_ruin_cold": [
+      "minecraft:frozen_ocean",
+      "minecraft:cold_ocean",
+      "minecraft:ocean",
+      "minecraft:deep_frozen_ocean",
+      "minecraft:deep_cold_ocean",
+      "minecraft:deep_ocean"
+    ],
+    "#minecraft:has_structure/ocean_ruin_warm": [
+      "minecraft:lukewarm_ocean",
+      "minecraft:warm_ocean",
+      "minecraft:deep_lukewarm_ocean"
+    ],
+    "#minecraft:has_structure/pillager_outpost": [
+      "minecraft:desert",
+      "minecraft:plains",
+      "minecraft:savanna",
+      "minecraft:snowy_plains",
+      "minecraft:taiga",
+      "#minecraft:is_mountain",
+      "minecraft:grove"
+    ],
+    "#minecraft:has_structure/ruined_portal_desert": [
+      "minecraft:desert"
+    ],
+    "#minecraft:has_structure/ruined_portal_jungle": [
+      "#minecraft:is_jungle"
+    ],
+    "#minecraft:has_structure/ruined_portal_mountain": [
+      "#minecraft:is_badlands",
+      "#minecraft:is_hill",
+      "minecraft:savanna_plateau",
+      "minecraft:windswept_savanna",
+      "minecraft:stony_shore",
+      "#minecraft:is_mountain"
+    ],
+    "#minecraft:has_structure/ruined_portal_nether": [
+      "#minecraft:is_nether"
+    ],
+    "#minecraft:has_structure/ruined_portal_ocean": [
+      "#minecraft:is_ocean"
+    ],
+    "#minecraft:has_structure/ruined_portal_standard": [
+      "#minecraft:is_beach",
+      "#minecraft:is_river",
+      "#minecraft:is_taiga",
+      "#minecraft:is_forest",
+      "minecraft:mushroom_fields",
+      "minecraft:ice_spikes",
+      "minecraft:dripstone_caves",
+      "minecraft:lush_caves",
+      "minecraft:savanna",
+      "minecraft:snowy_plains",
+      "minecraft:plains",
+      "minecraft:sunflower_plains"
+    ],
+    "#minecraft:has_structure/ruined_portal_swamp": [
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "#minecraft:has_structure/shipwreck": [
+      "#minecraft:is_ocean"
+    ],
+    "#minecraft:has_structure/shipwreck_beached": [
+      "#minecraft:is_beach"
+    ],
+    "#minecraft:has_structure/stronghold": [
+      "#minecraft:is_overworld"
+    ],
+    "#minecraft:has_structure/swamp_hut": [
+      "minecraft:swamp"
+    ],
+    "#minecraft:has_structure/trail_ruins": [
+      "minecraft:taiga",
+      "minecraft:snowy_taiga",
+      "minecraft:old_growth_pine_taiga",
+      "minecraft:old_growth_spruce_taiga",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:jungle"
+    ],
+    "#minecraft:has_structure/trial_chambers": [
+      "minecraft:mushroom_fields",
+      "minecraft:deep_frozen_ocean",
+      "minecraft:frozen_ocean",
+      "minecraft:deep_cold_ocean",
+      "minecraft:cold_ocean",
+      "minecraft:deep_ocean",
+      "minecraft:ocean",
+      "minecraft:deep_lukewarm_ocean",
+      "minecraft:lukewarm_ocean",
+      "minecraft:warm_ocean",
+      "minecraft:stony_shore",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp",
+      "minecraft:snowy_slopes",
+      "minecraft:snowy_plains",
+      "minecraft:snowy_beach",
+      "minecraft:windswept_gravelly_hills",
+      "minecraft:grove",
+      "minecraft:windswept_hills",
+      "minecraft:snowy_taiga",
+      "minecraft:windswept_forest",
+      "minecraft:taiga",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:beach",
+      "minecraft:forest",
+      "minecraft:old_growth_spruce_taiga",
+      "minecraft:flower_forest",
+      "minecraft:birch_forest",
+      "minecraft:dark_forest",
+      "minecraft:savanna_plateau",
+      "minecraft:savanna",
+      "minecraft:jungle",
+      "minecraft:badlands",
+      "minecraft:desert",
+      "minecraft:wooded_badlands",
+      "minecraft:jagged_peaks",
+      "minecraft:stony_peaks",
+      "minecraft:frozen_river",
+      "minecraft:river",
+      "minecraft:ice_spikes",
+      "minecraft:old_growth_pine_taiga",
+      "minecraft:sunflower_plains",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:sparse_jungle",
+      "minecraft:bamboo_jungle",
+      "minecraft:eroded_badlands",
+      "minecraft:windswept_savanna",
+      "minecraft:cherry_grove",
+      "minecraft:frozen_peaks",
+      "minecraft:dripstone_caves",
+      "minecraft:lush_caves"
+    ],
+    "#minecraft:has_structure/village_desert": [
+      "minecraft:desert"
+    ],
+    "#minecraft:has_structure/village_plains": [
+      "minecraft:plains",
+      "minecraft:meadow"
+    ],
+    "#minecraft:has_structure/village_savanna": [
+      "minecraft:savanna"
+    ],
+    "#minecraft:has_structure/village_snowy": [
+      "minecraft:snowy_plains"
+    ],
+    "#minecraft:has_structure/village_taiga": [
+      "minecraft:taiga"
+    ],
+    "#minecraft:has_structure/woodland_mansion": [
+      "minecraft:dark_forest"
+    ],
+    "#minecraft:increased_fire_burnout": [
+      "minecraft:bamboo_jungle",
+      "minecraft:mushroom_fields",
+      "minecraft:mangrove_swamp",
+      "minecraft:snowy_slopes",
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:swamp",
+      "minecraft:jungle"
+    ],
+    "#minecraft:is_badlands": [
+      "minecraft:badlands",
+      "minecraft:eroded_badlands",
+      "minecraft:wooded_badlands"
+    ],
+    "#minecraft:is_beach": [
+      "minecraft:beach",
+      "minecraft:snowy_beach"
+    ],
+    "#minecraft:is_deep_ocean": [
+      "minecraft:deep_frozen_ocean",
+      "minecraft:deep_cold_ocean",
+      "minecraft:deep_ocean",
+      "minecraft:deep_lukewarm_ocean"
+    ],
+    "#minecraft:is_end": [
+      "minecraft:the_end",
+      "minecraft:end_highlands",
+      "minecraft:end_midlands",
+      "minecraft:small_end_islands",
+      "minecraft:end_barrens"
+    ],
+    "#minecraft:is_forest": [
+      "minecraft:forest",
+      "minecraft:flower_forest",
+      "minecraft:birch_forest",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:dark_forest",
+      "minecraft:grove"
+    ],
+    "#minecraft:is_hill": [
+      "minecraft:windswept_hills",
+      "minecraft:windswept_forest",
+      "minecraft:windswept_gravelly_hills"
+    ],
+    "#minecraft:is_jungle": [
+      "minecraft:bamboo_jungle",
+      "minecraft:jungle",
+      "minecraft:sparse_jungle"
+    ],
+    "#minecraft:is_mountain": [
+      "minecraft:meadow",
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:stony_peaks",
+      "minecraft:snowy_slopes",
+      "minecraft:cherry_grove"
+    ],
+    "#minecraft:is_nether": [
+      "minecraft:nether_wastes",
+      "minecraft:soul_sand_valley",
+      "minecraft:crimson_forest",
+      "minecraft:warped_forest",
+      "minecraft:basalt_deltas"
+    ],
+    "#minecraft:is_ocean": [
+      "#minecraft:is_deep_ocean",
+      "minecraft:frozen_ocean",
+      "minecraft:ocean",
+      "minecraft:cold_ocean",
+      "minecraft:lukewarm_ocean",
+      "minecraft:warm_ocean"
+    ],
+    "#minecraft:is_overworld": [
+      "minecraft:mushroom_fields",
+      "minecraft:deep_frozen_ocean",
+      "minecraft:frozen_ocean",
+      "minecraft:deep_cold_ocean",
+      "minecraft:cold_ocean",
+      "minecraft:deep_ocean",
+      "minecraft:ocean",
+      "minecraft:deep_lukewarm_ocean",
+      "minecraft:lukewarm_ocean",
+      "minecraft:warm_ocean",
+      "minecraft:stony_shore",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp",
+      "minecraft:snowy_slopes",
+      "minecraft:snowy_plains",
+      "minecraft:snowy_beach",
+      "minecraft:windswept_gravelly_hills",
+      "minecraft:grove",
+      "minecraft:windswept_hills",
+      "minecraft:snowy_taiga",
+      "minecraft:windswept_forest",
+      "minecraft:taiga",
+      "minecraft:plains",
+      "minecraft:meadow",
+      "minecraft:beach",
+      "minecraft:forest",
+      "minecraft:old_growth_spruce_taiga",
+      "minecraft:flower_forest",
+      "minecraft:birch_forest",
+      "minecraft:dark_forest",
+      "minecraft:savanna_plateau",
+      "minecraft:savanna",
+      "minecraft:jungle",
+      "minecraft:badlands",
+      "minecraft:desert",
+      "minecraft:wooded_badlands",
+      "minecraft:jagged_peaks",
+      "minecraft:stony_peaks",
+      "minecraft:frozen_river",
+      "minecraft:river",
+      "minecraft:ice_spikes",
+      "minecraft:old_growth_pine_taiga",
+      "minecraft:sunflower_plains",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:sparse_jungle",
+      "minecraft:bamboo_jungle",
+      "minecraft:eroded_badlands",
+      "minecraft:windswept_savanna",
+      "minecraft:cherry_grove",
+      "minecraft:frozen_peaks",
+      "minecraft:dripstone_caves",
+      "minecraft:lush_caves",
+      "minecraft:deep_dark"
+    ],
+    "#minecraft:is_river": [
+      "minecraft:river",
+      "minecraft:frozen_river"
+    ],
+    "#minecraft:is_savanna": [
+      "minecraft:savanna",
+      "minecraft:savanna_plateau",
+      "minecraft:windswept_savanna"
+    ],
+    "#minecraft:is_taiga": [
+      "minecraft:taiga",
+      "minecraft:snowy_taiga",
+      "minecraft:old_growth_pine_taiga",
+      "minecraft:old_growth_spruce_taiga"
+    ],
+    "#minecraft:mineshaft_blocking": [
+      "minecraft:deep_dark"
+    ],
+    "#minecraft:more_frequent_drowned_spawns": [
+      "#minecraft:is_river"
+    ],
+    "#minecraft:plays_underwater_music": [
+      "#minecraft:is_ocean",
+      "#minecraft:is_river"
+    ],
+    "#minecraft:polar_bears_spawn_on_alternate_blocks": [
+      "minecraft:frozen_ocean",
+      "minecraft:deep_frozen_ocean"
+    ],
+    "#minecraft:produces_corals_from_bonemeal": [
+      "minecraft:warm_ocean"
+    ],
+    "#minecraft:reduce_water_ambient_spawns": [
+      "#minecraft:is_river"
+    ],
+    "#minecraft:required_ocean_monument_surrounding": [
+      "#minecraft:is_ocean",
+      "#minecraft:is_river"
+    ],
+    "#minecraft:snow_golem_melts": [
+      "minecraft:badlands",
+      "minecraft:basalt_deltas",
+      "minecraft:crimson_forest",
+      "minecraft:desert",
+      "minecraft:eroded_badlands",
+      "minecraft:nether_wastes",
+      "minecraft:savanna",
+      "minecraft:savanna_plateau",
+      "minecraft:soul_sand_valley",
+      "minecraft:warped_forest",
+      "minecraft:windswept_savanna",
+      "minecraft:wooded_badlands"
+    ],
+    "#minecraft:spawns_cold_variant_frogs": [
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:snowy_slopes",
+      "minecraft:frozen_ocean",
+      "minecraft:deep_frozen_ocean",
+      "minecraft:grove",
+      "minecraft:deep_dark",
+      "minecraft:frozen_river",
+      "minecraft:snowy_taiga",
+      "minecraft:snowy_beach",
+      "#minecraft:is_end"
+    ],
+    "#minecraft:spawns_gold_rabbits": [
+      "minecraft:desert"
+    ],
+    "#minecraft:spawns_snow_foxes": [
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:frozen_ocean",
+      "minecraft:snowy_taiga",
+      "minecraft:frozen_river",
+      "minecraft:snowy_beach",
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:snowy_slopes",
+      "minecraft:grove"
+    ],
+    "#minecraft:spawns_warm_variant_frogs": [
+      "minecraft:desert",
+      "minecraft:warm_ocean",
+      "#minecraft:is_jungle",
+      "#minecraft:is_savanna",
+      "#minecraft:is_nether",
+      "#minecraft:is_badlands",
+      "minecraft:mangrove_swamp"
+    ],
+    "#minecraft:spawns_white_rabbits": [
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:frozen_ocean",
+      "minecraft:snowy_taiga",
+      "minecraft:frozen_river",
+      "minecraft:snowy_beach",
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:snowy_slopes",
+      "minecraft:grove"
+    ],
+    "#minecraft:stronghold_biased_to": [
+      "minecraft:plains",
+      "minecraft:sunflower_plains",
+      "minecraft:snowy_plains",
+      "minecraft:ice_spikes",
+      "minecraft:desert",
+      "minecraft:forest",
+      "minecraft:flower_forest",
+      "minecraft:birch_forest",
+      "minecraft:dark_forest",
+      "minecraft:old_growth_birch_forest",
+      "minecraft:old_growth_pine_taiga",
+      "minecraft:old_growth_spruce_taiga",
+      "minecraft:taiga",
+      "minecraft:snowy_taiga",
+      "minecraft:savanna",
+      "minecraft:savanna_plateau",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_gravelly_hills",
+      "minecraft:windswept_forest",
+      "minecraft:windswept_savanna",
+      "minecraft:jungle",
+      "minecraft:sparse_jungle",
+      "minecraft:bamboo_jungle",
+      "minecraft:badlands",
+      "minecraft:eroded_badlands",
+      "minecraft:wooded_badlands",
+      "minecraft:meadow",
+      "minecraft:grove",
+      "minecraft:snowy_slopes",
+      "minecraft:frozen_peaks",
+      "minecraft:jagged_peaks",
+      "minecraft:stony_peaks",
+      "minecraft:mushroom_fields",
+      "minecraft:dripstone_caves",
+      "minecraft:lush_caves"
+    ],
+    "#minecraft:water_on_map_outlines": [
+      "#minecraft:is_ocean",
+      "#minecraft:is_river",
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp"
+    ],
+    "#minecraft:without_patrol_spawns": [
+      "minecraft:mushroom_fields"
+    ],
+    "#minecraft:without_wandering_trader_spawns": [
+      "minecraft:the_void"
+    ],
+    "#minecraft:without_zombie_sieges": [
+      "minecraft:mushroom_fields"
+    ]
+  }
+}

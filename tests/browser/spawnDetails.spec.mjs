@@ -54,9 +54,12 @@ test('biome buttons open with Enter and Space; Escape and close restore the init
   await expect(panel).toBeVisible();
   await expect(trigger).toHaveAttribute('aria-expanded', 'true');
   await expect(trigger).toHaveAttribute('aria-controls', await panel.getAttribute('id'));
-  await expect(panel).toContainText('#cobblemon:is_badlands');
+  await expect(panel).toContainText('minecraft:desert');
+  await expect(panel).toContainText('Minecraft biomes');
   const close = panel.getByRole('button', { name: 'Close biome details', exact: true });
   await expect(close).toBeFocused();
+  await panel.getByText(/^Included tags/).click();
+  await expect(panel.getByText('#cobblemon:is_badlands', { exact: true })).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(panel).toBeHidden();
   await expect(trigger).toHaveAttribute('aria-expanded', 'false');
@@ -77,7 +80,8 @@ test('pointer-opened long biome details stay bounded at 320px and after a short-
   else await trigger.click();
   const panel = details(page, longTag);
   await expectViewportBounds(page, panel);
-  await expect(panel).toContainText('No entries found for this tag');
+  await expect(panel).toContainText('No Minecraft biomes found in this reference.');
+  await expect(panel).toContainText('Unresolved tags');
   await page.setViewportSize({ width: 320, height: 320 });
   await expectViewportBounds(page, panel);
   const close = panel.getByRole('button', { name: 'Close biome details', exact: true });
