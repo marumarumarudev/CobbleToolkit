@@ -11,6 +11,14 @@ test("the versioned reference resolves snowy and forest biomes", () => {
   assert.equal(biomeName("minecraft:snowy_plains"), "Snowy Plains");
 });
 
+test("Cobblemon plateau expands the shared Fabric convention tag", () => {
+  const result = resolveBiomeTag("#cobblemon:is_plateau", tags);
+  assert.deepEqual(result.biomes.filter((id) => id.startsWith("minecraft:")), [
+    "minecraft:cherry_grove", "minecraft:meadow", "minecraft:savanna_plateau", "minecraft:wooded_badlands",
+  ]);
+  assert.ok(!result.unresolved.includes("#c:is_plateau"));
+});
+
 test("nested tags deduplicate biomes and report missing or cyclic references", () => {
   const result = resolveBiomeTag("#cobblemon:root", {
     "#cobblemon:root": ["minecraft:plains", "#minecraft:nested", { id: "#mod:missing", required: false }],

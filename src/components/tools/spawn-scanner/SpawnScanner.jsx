@@ -833,7 +833,7 @@ export default function SpawnScanner() {
             </button>
           </div>
           <div tabIndex={0} aria-label="Biome entries" className="min-h-0 overflow-y-auto px-3 py-2 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent">
-            <p className="mb-3 text-xs text-text-secondary">Cobblemon 1.8.4 + Minecraft Java 1.21.1 reference. Your server’s mods and datapacks may differ.</p>
+            <p className="mb-3 text-xs text-text-secondary">Cobblemon 1.8.4 and Minecraft Java 1.21.1, including Fabric’s shared biome tags. Your server’s mods and datapacks may differ.</p>
             {!biomeTagsLoaded ? <p>Loading biome reference…</p> : !Object.keys(biomeTagsMap).length ? (
               <p>Could not load the biome reference.</p>
             ) : (
