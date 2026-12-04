@@ -10,6 +10,7 @@ async function loadSpawns(page) {
     spawns: [{
       id: 'hidden-field-needle', pokemon: 'ditto', type: 'pokemon',
       bucket: 'common', level: '5-10', weight: 10,
+      presets: ['natural', 'example:unknown'],
       condition: { biomes: [tag, longTag] },
     }],
   }));
@@ -89,6 +90,26 @@ test('pointer-opened long biome details stay bounded at 320px and after a short-
   await close.click();
   await expect(panel).toBeHidden();
   await expect(trigger).toBeFocused();
+});
+
+test('preset chips show rules, switch context, and restore focus', async ({ page }) => {
+  await loadSpawns(page);
+  await page.getByLabel('Column view').selectOption('all');
+  const natural = biomeTrigger(page, 'natural');
+  const unknown = biomeTrigger(page, 'example:unknown');
+  await natural.press('Enter');
+  const panel = details(page, 'natural');
+  await expect(panel).toContainText('Requires');
+  await expect(panel).toContainText('Excludes');
+  await expect(panel).toContainText('Farmland');
+  await panel.getByText(/^Natural · \d+ blocks$/).click();
+  await expect(panel.getByText('Moss Block', { exact: true })).toBeVisible();
+  await panel.getByText('Technical details').click();
+  await expect(panel.getByText(/minecraft:farmland/)).toBeVisible();
+  await unknown.press('Enter');
+  await expect(details(page, 'example:unknown')).toContainText('Preset not found');
+  await page.keyboard.press('Escape');
+  await expect(unknown).toBeFocused();
 });
 
 test('clear search has a 44px target and restores rows without changing the column selection', async ({ page }) => {

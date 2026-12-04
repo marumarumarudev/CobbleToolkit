@@ -1,0 +1,706 @@
+{
+  "#c:end_stones": [
+    "minecraft:end_stone"
+  ],
+  "#c:gravels": [
+    "minecraft:gravel"
+  ],
+  "#c:netherracks": [
+    "minecraft:netherrack"
+  ],
+  "#c:ores": [
+    {
+      "id": "#c:ores/coal",
+      "required": false
+    },
+    {
+      "id": "#c:ores/copper",
+      "required": false
+    },
+    {
+      "id": "#c:ores/diamond",
+      "required": false
+    },
+    {
+      "id": "#c:ores/emerald",
+      "required": false
+    },
+    {
+      "id": "#c:ores/gold",
+      "required": false
+    },
+    {
+      "id": "#c:ores/iron",
+      "required": false
+    },
+    {
+      "id": "#c:ores/lapis",
+      "required": false
+    },
+    {
+      "id": "#c:ores/netherite_scrap",
+      "required": false
+    },
+    {
+      "id": "#c:ores/redstone",
+      "required": false
+    },
+    {
+      "id": "#c:ores/quartz",
+      "required": false
+    },
+    "#cobblemon:fire_stone_ores",
+    "#cobblemon:water_stone_ores",
+    "#cobblemon:thunder_stone_ores",
+    "#cobblemon:leaf_stone_ores",
+    "#cobblemon:moon_stone_ores",
+    "#cobblemon:sun_stone_ores",
+    "#cobblemon:shiny_stone_ores",
+    "#cobblemon:dawn_stone_ores",
+    "#cobblemon:dusk_stone_ores",
+    "#cobblemon:ice_stone_ores"
+  ],
+  "#c:ores/coal": [
+    {
+      "id": "#minecraft:coal_ores",
+      "required": false
+    }
+  ],
+  "#c:ores/copper": [
+    {
+      "id": "#minecraft:copper_ores",
+      "required": false
+    }
+  ],
+  "#c:ores/diamond": [
+    {
+      "id": "#minecraft:diamond_ores",
+      "required": false
+    }
+  ],
+  "#c:ores/emerald": [
+    {
+      "id": "#minecraft:emerald_ores",
+      "required": false
+    }
+  ],
+  "#c:ores/gold": [
+    {
+      "id": "#minecraft:gold_ores",
+      "required": false
+    }
+  ],
+  "#c:ores/iron": [
+    {
+      "id": "#minecraft:iron_ores",
+      "required": false
+    }
+  ],
+  "#c:ores/lapis": [
+    {
+      "id": "#minecraft:lapis_ores",
+      "required": false
+    }
+  ],
+  "#c:ores/netherite_scrap": [
+    "minecraft:ancient_debris"
+  ],
+  "#c:ores/quartz": [
+    "minecraft:nether_quartz_ore",
+    {
+      "id": "#c:quartz_ores",
+      "required": false
+    }
+  ],
+  "#c:ores/redstone": [
+    {
+      "id": "#minecraft:redstone_ores",
+      "required": false
+    }
+  ],
+  "#c:sands": [
+    {
+      "id": "#c:sands/colorless",
+      "required": false
+    },
+    {
+      "id": "#c:sands/red",
+      "required": false
+    }
+  ],
+  "#c:sands/colorless": [
+    "minecraft:sand"
+  ],
+  "#c:sands/red": [
+    "minecraft:red_sand"
+  ],
+  "#c:stones": [
+    "minecraft:stone",
+    "minecraft:andesite",
+    "minecraft:diorite",
+    "minecraft:granite",
+    "minecraft:tuff",
+    "minecraft:deepslate"
+  ],
+  "#cobblemon:ancient_city_blocks": [
+    "minecraft:chiseled_deepslate",
+    "minecraft:cobbled_deepslate_wall",
+    "minecraft:cracked_deepslate_bricks",
+    "minecraft:cracked_deepslate_tiles",
+    "minecraft:deepslate_brick_slab",
+    "minecraft:deepslate_brick_stairs",
+    "minecraft:deepslate_brick_wall",
+    "minecraft:deepslate_bricks",
+    "minecraft:deepslate_tile_slab",
+    "minecraft:deepslate_tile_stairs",
+    "minecraft:deepslate_tile_wall",
+    "minecraft:deepslate_tiles",
+    "minecraft:polished_basalt",
+    "minecraft:polished_deepslate",
+    "minecraft:polished_deepslate_slab",
+    "minecraft:polished_deepslate_wall"
+  ],
+  "#cobblemon:apricorn_logs": [
+    "cobblemon:apricorn_log",
+    "cobblemon:apricorn_wood",
+    "cobblemon:stripped_apricorn_log",
+    "cobblemon:stripped_apricorn_wood"
+  ],
+  "#cobblemon:concrete_blocks": [
+    "minecraft:white_concrete",
+    "minecraft:orange_concrete",
+    "minecraft:magenta_concrete",
+    "minecraft:light_blue_concrete",
+    "minecraft:yellow_concrete",
+    "minecraft:lime_concrete",
+    "minecraft:pink_concrete",
+    "minecraft:gray_concrete",
+    "minecraft:light_gray_concrete",
+    "minecraft:cyan_concrete",
+    "minecraft:purple_concrete",
+    "minecraft:blue_concrete",
+    "minecraft:brown_concrete",
+    "minecraft:green_concrete",
+    "minecraft:red_concrete",
+    "minecraft:black_concrete"
+  ],
+  "#cobblemon:dawn_stone_ores": [
+    "cobblemon:dawn_stone_ore",
+    "cobblemon:deepslate_dawn_stone_ore"
+  ],
+  "#cobblemon:desert_pyramid_blocks": [
+    "minecraft:chiseled_sandstone",
+    "minecraft:orange_terracotta"
+  ],
+  "#cobblemon:dusk_stone_ores": [
+    "cobblemon:dusk_stone_ore",
+    "cobblemon:deepslate_dusk_stone_ore"
+  ],
+  "#cobblemon:fire_stone_ores": [
+    "cobblemon:fire_stone_ore",
+    "cobblemon:deepslate_fire_stone_ore",
+    "cobblemon:nether_fire_stone_ore"
+  ],
+  "#cobblemon:glazed_terracotta_blocks": [
+    "minecraft:black_glazed_terracotta",
+    "minecraft:blue_glazed_terracotta",
+    "minecraft:brown_glazed_terracotta",
+    "minecraft:cyan_glazed_terracotta",
+    "minecraft:gray_glazed_terracotta",
+    "minecraft:green_glazed_terracotta",
+    "minecraft:light_blue_glazed_terracotta",
+    "minecraft:light_gray_glazed_terracotta",
+    "minecraft:lime_glazed_terracotta",
+    "minecraft:magenta_glazed_terracotta",
+    "minecraft:orange_glazed_terracotta",
+    "minecraft:pink_glazed_terracotta",
+    "minecraft:purple_glazed_terracotta",
+    "minecraft:red_glazed_terracotta",
+    "minecraft:white_glazed_terracotta",
+    "minecraft:yellow_glazed_terracotta"
+  ],
+  "#cobblemon:ice_stone_ores": [
+    "cobblemon:ice_stone_ore",
+    "cobblemon:deepslate_ice_stone_ore"
+  ],
+  "#cobblemon:jungle_pyramid_blocks": [
+    "minecraft:chiseled_stone_bricks",
+    "minecraft:mossy_cobblestone"
+  ],
+  "#cobblemon:leaf_stone_ores": [
+    "cobblemon:leaf_stone_ore",
+    "cobblemon:deepslate_leaf_stone_ore"
+  ],
+  "#cobblemon:mansion_bedroom_blocks": [
+    "minecraft:blue_carpet",
+    "minecraft:cyan_carpet",
+    "minecraft:light_blue_carpet",
+    "minecraft:purple_carpet",
+    "minecraft:red_wool",
+    "minecraft:white_wool"
+  ],
+  "#cobblemon:mansion_blocks": [
+    "minecraft:birch_planks",
+    "minecraft:cobblestone_stairs",
+    "minecraft:cobblestone_wall",
+    "minecraft:dark_oak_planks"
+  ],
+  "#cobblemon:mansion_dining_blocks": [
+    "minecraft:birch_planks",
+    "minecraft:cobblestone_stairs",
+    "minecraft:cobblestone_wall",
+    "minecraft:dark_oak_planks"
+  ],
+  "#cobblemon:moon_stone_ores": [
+    "cobblemon:moon_stone_ore",
+    "cobblemon:deepslate_moon_stone_ore",
+    "cobblemon:dripstone_moon_stone_ore"
+  ],
+  "#cobblemon:natural": [
+    "minecraft:big_dripleaf",
+    "minecraft:lily_pad",
+    "minecraft:moss_block",
+    "minecraft:moss_carpet",
+    "minecraft:sculk",
+    "minecraft:snow_block",
+    "#minecraft:animals_spawnable_on",
+    "#minecraft:crystal_sound_blocks",
+    "#minecraft:base_stone_nether",
+    "#minecraft:base_stone_overworld",
+    "#minecraft:coal_ores",
+    "#minecraft:copper_ores",
+    "#minecraft:coral_blocks",
+    "#minecraft:diamond_ores",
+    "#minecraft:dirt",
+    "#minecraft:emerald_ores",
+    "#minecraft:sculk_replaceable",
+    "#minecraft:gold_ores",
+    "#minecraft:ice",
+    "#minecraft:iron_ores",
+    "#minecraft:lapis_ores",
+    "#minecraft:nylium",
+    "#minecraft:redstone_ores",
+    "#minecraft:sand",
+    "#minecraft:snow",
+    "#minecraft:terracotta",
+    "#minecraft:valid_spawn",
+    "#cobblemon:type_gem_blocks",
+    {
+      "id": "#c:coral_blocks",
+      "required": false
+    },
+    {
+      "id": "#c:dirts",
+      "required": false
+    },
+    {
+      "id": "#c:end_stones",
+      "required": false
+    },
+    {
+      "id": "#c:gems",
+      "required": false
+    },
+    {
+      "id": "#c:gravels",
+      "required": false
+    },
+    {
+      "id": "#c:netherracks",
+      "required": false
+    },
+    {
+      "id": "#c:ores",
+      "required": false
+    },
+    {
+      "id": "#c:sands",
+      "required": false
+    },
+    {
+      "id": "#c:stones",
+      "required": false
+    }
+  ],
+  "#cobblemon:redstone_blocks": [
+    "minecraft:activator_rail",
+    "minecraft:comparator",
+    "minecraft:daylight_detector",
+    "minecraft:detector_rail",
+    "minecraft:dispenser",
+    "minecraft:dropper",
+    "minecraft:hopper",
+    "minecraft:observer",
+    "minecraft:piston",
+    "minecraft:powered_rail",
+    "minecraft:redstone_block",
+    "minecraft:redstone_lamp",
+    "minecraft:redstone_torch",
+    "minecraft:redstone_wire",
+    "minecraft:repeater",
+    "minecraft:sticky_piston",
+    {
+      "id": "#c:redstone_blocks",
+      "required": false
+    }
+  ],
+  "#cobblemon:ruined_portal_blocks": [
+    "minecraft:crying_obsidian",
+    "minecraft:netherrack",
+    "minecraft:obsidian"
+  ],
+  "#cobblemon:saccharine_logs": [
+    "cobblemon:saccharine_log",
+    "cobblemon:saccharine_log_slathered",
+    "cobblemon:saccharine_wood",
+    "cobblemon:stripped_saccharine_log",
+    "cobblemon:stripped_saccharine_wood"
+  ],
+  "#cobblemon:shiny_stone_ores": [
+    "cobblemon:shiny_stone_ore",
+    "cobblemon:deepslate_shiny_stone_ore"
+  ],
+  "#cobblemon:sun_stone_ores": [
+    "cobblemon:sun_stone_ore",
+    "cobblemon:deepslate_sun_stone_ore",
+    "cobblemon:terracotta_sun_stone_ore"
+  ],
+  "#cobblemon:thunder_stone_ores": [
+    "cobblemon:thunder_stone_ore",
+    "cobblemon:deepslate_thunder_stone_ore"
+  ],
+  "#cobblemon:trail_ruins_blocks": [
+    "#minecraft:terracotta",
+    "#cobblemon:glazed_terracotta_blocks",
+    "minecraft:bricks",
+    "minecraft:mud_bricks",
+    "minecraft:suspicious_gravel"
+  ],
+  "#cobblemon:trees": [
+    "#minecraft:leaves",
+    "#minecraft:logs",
+    "#minecraft:overworld_natural_logs",
+    {
+      "id": "#c:leaves",
+      "required": false
+    },
+    {
+      "id": "#c:logs",
+      "required": false
+    }
+  ],
+  "#cobblemon:type_gem_blocks": [
+    "cobblemon:normal_gem_block",
+    "cobblemon:fire_gem_block",
+    "cobblemon:water_gem_block",
+    "cobblemon:electric_gem_block",
+    "cobblemon:grass_gem_block",
+    "cobblemon:ice_gem_block",
+    "cobblemon:fighting_gem_block",
+    "cobblemon:poison_gem_block",
+    "cobblemon:ground_gem_block",
+    "cobblemon:flying_gem_block",
+    "cobblemon:psychic_gem_block",
+    "cobblemon:bug_gem_block",
+    "cobblemon:rock_gem_block",
+    "cobblemon:ghost_gem_block",
+    "cobblemon:dragon_gem_block",
+    "cobblemon:dark_gem_block",
+    "cobblemon:steel_gem_block",
+    "cobblemon:fairy_gem_block"
+  ],
+  "#cobblemon:water_stone_ores": [
+    "cobblemon:water_stone_ore",
+    "cobblemon:deepslate_water_stone_ore"
+  ],
+  "#minecraft:acacia_logs": [
+    "minecraft:acacia_log",
+    "minecraft:acacia_wood",
+    "minecraft:stripped_acacia_log",
+    "minecraft:stripped_acacia_wood"
+  ],
+  "#minecraft:animals_spawnable_on": [
+    "minecraft:grass_block"
+  ],
+  "#minecraft:base_stone_nether": [
+    "minecraft:netherrack",
+    "minecraft:basalt",
+    "minecraft:blackstone"
+  ],
+  "#minecraft:base_stone_overworld": [
+    "minecraft:stone",
+    "minecraft:granite",
+    "minecraft:diorite",
+    "minecraft:andesite",
+    "minecraft:tuff",
+    "minecraft:deepslate"
+  ],
+  "#minecraft:birch_logs": [
+    "minecraft:birch_log",
+    "minecraft:birch_wood",
+    "minecraft:stripped_birch_log",
+    "minecraft:stripped_birch_wood"
+  ],
+  "#minecraft:cherry_logs": [
+    "minecraft:cherry_log",
+    "minecraft:cherry_wood",
+    "minecraft:stripped_cherry_log",
+    "minecraft:stripped_cherry_wood"
+  ],
+  "#minecraft:coal_ores": [
+    "minecraft:coal_ore",
+    "minecraft:deepslate_coal_ore"
+  ],
+  "#minecraft:convertable_to_mud": [
+    "minecraft:dirt",
+    "minecraft:coarse_dirt",
+    "minecraft:rooted_dirt"
+  ],
+  "#minecraft:copper_ores": [
+    "minecraft:copper_ore",
+    "minecraft:deepslate_copper_ore"
+  ],
+  "#minecraft:coral_blocks": [
+    "minecraft:tube_coral_block",
+    "minecraft:brain_coral_block",
+    "minecraft:bubble_coral_block",
+    "minecraft:fire_coral_block",
+    "minecraft:horn_coral_block"
+  ],
+  "#minecraft:crimson_stems": [
+    "minecraft:crimson_stem",
+    "minecraft:stripped_crimson_stem",
+    "minecraft:crimson_hyphae",
+    "minecraft:stripped_crimson_hyphae"
+  ],
+  "#minecraft:crystal_sound_blocks": [
+    "minecraft:amethyst_block",
+    "minecraft:budding_amethyst",
+    "#cobblemon:type_gem_blocks"
+  ],
+  "#minecraft:dark_oak_logs": [
+    "minecraft:dark_oak_log",
+    "minecraft:dark_oak_wood",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:stripped_dark_oak_wood"
+  ],
+  "#minecraft:diamond_ores": [
+    "minecraft:diamond_ore",
+    "minecraft:deepslate_diamond_ore"
+  ],
+  "#minecraft:dirt": [
+    "minecraft:dirt",
+    "minecraft:grass_block",
+    "minecraft:podzol",
+    "minecraft:coarse_dirt",
+    "minecraft:mycelium",
+    "minecraft:rooted_dirt",
+    "minecraft:moss_block",
+    "minecraft:mud",
+    "minecraft:muddy_mangrove_roots"
+  ],
+  "#minecraft:emerald_ores": [
+    "minecraft:emerald_ore",
+    "minecraft:deepslate_emerald_ore"
+  ],
+  "#minecraft:gold_ores": [
+    "minecraft:gold_ore",
+    "minecraft:nether_gold_ore",
+    "minecraft:deepslate_gold_ore"
+  ],
+  "#minecraft:ice": [
+    "minecraft:ice",
+    "minecraft:packed_ice",
+    "minecraft:blue_ice",
+    "minecraft:frosted_ice"
+  ],
+  "#minecraft:iron_ores": [
+    "minecraft:iron_ore",
+    "minecraft:deepslate_iron_ore"
+  ],
+  "#minecraft:jungle_logs": [
+    "minecraft:jungle_log",
+    "minecraft:jungle_wood",
+    "minecraft:stripped_jungle_log",
+    "minecraft:stripped_jungle_wood"
+  ],
+  "#minecraft:lapis_ores": [
+    "minecraft:lapis_ore",
+    "minecraft:deepslate_lapis_ore"
+  ],
+  "#minecraft:leaves": [
+    "minecraft:jungle_leaves",
+    "minecraft:oak_leaves",
+    "minecraft:spruce_leaves",
+    "minecraft:dark_oak_leaves",
+    "minecraft:acacia_leaves",
+    "minecraft:birch_leaves",
+    "minecraft:azalea_leaves",
+    "minecraft:flowering_azalea_leaves",
+    "minecraft:mangrove_leaves",
+    "minecraft:cherry_leaves",
+    "cobblemon:apricorn_leaves",
+    "cobblemon:saccharine_leaves"
+  ],
+  "#minecraft:logs": [
+    "#minecraft:logs_that_burn",
+    "#minecraft:crimson_stems",
+    "#minecraft:warped_stems",
+    "#cobblemon:apricorn_logs",
+    "#cobblemon:saccharine_logs"
+  ],
+  "#minecraft:logs_that_burn": [
+    "#minecraft:dark_oak_logs",
+    "#minecraft:oak_logs",
+    "#minecraft:acacia_logs",
+    "#minecraft:birch_logs",
+    "#minecraft:jungle_logs",
+    "#minecraft:spruce_logs",
+    "#minecraft:mangrove_logs",
+    "#minecraft:cherry_logs",
+    "#cobblemon:apricorn_logs",
+    "#cobblemon:saccharine_logs"
+  ],
+  "#minecraft:mangrove_logs": [
+    "minecraft:mangrove_log",
+    "minecraft:mangrove_wood",
+    "minecraft:stripped_mangrove_log",
+    "minecraft:stripped_mangrove_wood"
+  ],
+  "#minecraft:nylium": [
+    "minecraft:crimson_nylium",
+    "minecraft:warped_nylium"
+  ],
+  "#minecraft:oak_logs": [
+    "minecraft:oak_log",
+    "minecraft:oak_wood",
+    "minecraft:stripped_oak_log",
+    "minecraft:stripped_oak_wood"
+  ],
+  "#minecraft:overworld_natural_logs": [
+    "minecraft:acacia_log",
+    "minecraft:birch_log",
+    "minecraft:oak_log",
+    "minecraft:jungle_log",
+    "minecraft:spruce_log",
+    "minecraft:dark_oak_log",
+    "minecraft:mangrove_log",
+    "minecraft:cherry_log",
+    "cobblemon:apricorn_log",
+    "cobblemon:saccharine_log"
+  ],
+  "#minecraft:redstone_ores": [
+    "minecraft:redstone_ore",
+    "minecraft:deepslate_redstone_ore"
+  ],
+  "#minecraft:sand": [
+    "minecraft:sand",
+    "minecraft:red_sand",
+    "minecraft:suspicious_sand",
+    "minecraft:suspicious_sand"
+  ],
+  "#minecraft:sculk_replaceable": [
+    "#minecraft:base_stone_overworld",
+    "#minecraft:dirt",
+    "#minecraft:terracotta",
+    "#minecraft:nylium",
+    "#minecraft:base_stone_nether",
+    "minecraft:sand",
+    "minecraft:red_sand",
+    "minecraft:gravel",
+    "minecraft:soul_sand",
+    "minecraft:soul_soil",
+    "minecraft:calcite",
+    "minecraft:smooth_basalt",
+    "minecraft:clay",
+    "minecraft:dripstone_block",
+    "minecraft:end_stone",
+    "minecraft:red_sandstone",
+    "minecraft:sandstone"
+  ],
+  "#minecraft:snow": [
+    "minecraft:snow",
+    "minecraft:snow_block",
+    "minecraft:powder_snow"
+  ],
+  "#minecraft:spruce_logs": [
+    "minecraft:spruce_log",
+    "minecraft:spruce_wood",
+    "minecraft:stripped_spruce_log",
+    "minecraft:stripped_spruce_wood"
+  ],
+  "#minecraft:stone_bricks": [
+    "minecraft:stone_bricks",
+    "minecraft:mossy_stone_bricks",
+    "minecraft:cracked_stone_bricks",
+    "minecraft:chiseled_stone_bricks"
+  ],
+  "#minecraft:terracotta": [
+    "minecraft:terracotta",
+    "minecraft:white_terracotta",
+    "minecraft:orange_terracotta",
+    "minecraft:magenta_terracotta",
+    "minecraft:light_blue_terracotta",
+    "minecraft:yellow_terracotta",
+    "minecraft:lime_terracotta",
+    "minecraft:pink_terracotta",
+    "minecraft:gray_terracotta",
+    "minecraft:light_gray_terracotta",
+    "minecraft:cyan_terracotta",
+    "minecraft:purple_terracotta",
+    "minecraft:blue_terracotta",
+    "minecraft:brown_terracotta",
+    "minecraft:green_terracotta",
+    "minecraft:red_terracotta",
+    "minecraft:black_terracotta"
+  ],
+  "#minecraft:trail_ruins_replaceable": [
+    "minecraft:gravel"
+  ],
+  "#minecraft:valid_spawn": [
+    "minecraft:grass_block",
+    "minecraft:podzol"
+  ],
+  "#minecraft:warped_stems": [
+    "minecraft:warped_stem",
+    "minecraft:stripped_warped_stem",
+    "minecraft:warped_hyphae",
+    "minecraft:stripped_warped_hyphae"
+  ],
+  "#minecraft:wool": [
+    "minecraft:white_wool",
+    "minecraft:orange_wool",
+    "minecraft:magenta_wool",
+    "minecraft:light_blue_wool",
+    "minecraft:yellow_wool",
+    "minecraft:lime_wool",
+    "minecraft:pink_wool",
+    "minecraft:gray_wool",
+    "minecraft:light_gray_wool",
+    "minecraft:cyan_wool",
+    "minecraft:purple_wool",
+    "minecraft:blue_wool",
+    "minecraft:brown_wool",
+    "minecraft:green_wool",
+    "minecraft:red_wool",
+    "minecraft:black_wool"
+  ],
+  "#minecraft:wool_carpets": [
+    "minecraft:white_carpet",
+    "minecraft:orange_carpet",
+    "minecraft:magenta_carpet",
+    "minecraft:light_blue_carpet",
+    "minecraft:yellow_carpet",
+    "minecraft:lime_carpet",
+    "minecraft:pink_carpet",
+    "minecraft:gray_carpet",
+    "minecraft:light_gray_carpet",
+    "minecraft:cyan_carpet",
+    "minecraft:purple_carpet",
+    "minecraft:blue_carpet",
+    "minecraft:brown_carpet",
+    "minecraft:green_carpet",
+    "minecraft:red_carpet",
+    "minecraft:black_carpet"
+  ]
+}

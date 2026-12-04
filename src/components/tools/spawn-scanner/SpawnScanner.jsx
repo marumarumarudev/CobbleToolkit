@@ -1,6 +1,69 @@
 "use client";
 
 import { biomeName, resolveBiomeTag } from "@/utils/biomeTags";
+import spawnPresets from "../../../../public/data/spawnPresets.json";
+import presetBlockTags from "../../../../public/data/presetBlockTags.json";
+
+function PresetBlockTag({ tag }) {
+  const { biomes: blocks, unresolved } = resolveBiomeTag(tag, presetBlockTags);
+  if (!blocks.length && tag.startsWith("#c:")) return null;
+  const missing = unresolved.filter((id) => !id.startsWith("#c:"));
+  return (
+    <details className="my-1 rounded-md border border-accent/30 bg-accent-soft px-2 py-1">
+      <summary className="cursor-pointer text-accent">{biomeName(tag)} · {blocks.length ? `${blocks.length} blocks` : "Membership unavailable"}</summary>
+      <code className="text-xs text-text-secondary">{tag}</code>
+      {blocks.length > 0 && <ul className="my-2 grid gap-1 text-xs sm:grid-cols-2">
+        {blocks.map((block) => <li key={block} title={block}>{biomeName(block)}</li>)}
+      </ul>}
+      {missing.length > 0 && <p className="text-xs text-text-secondary">Not expanded: {missing.join(", ")}</p>}
+    </details>
+  );
+}
+
+const PRESET_RULE_LABELS = {
+  biomes: "Biomes", canSeeSky: "Can see the sky", fluid: "Fluid",
+  maxLight: "Maximum light level", maxY: "Maximum Y level", minY: "Minimum Y level",
+  neededBaseBlocks: "Blocks beneath the spawn", neededNearbyBlocks: "Nearby blocks",
+  structures: "Structures",
+};
+
+function PresetDetails({ presetId }) {
+  const id = presetId.includes(":") ? presetId : `cobblemon:${presetId}`;
+  const preset = Object.hasOwn(spawnPresets, id) ? spawnPresets[id] : null;
+  return (
+    <>
+      <p className="mb-4 text-xs text-text-secondary">Cobblemon 1.8.4 reference. Your server’s datapacks may change these rules.</p>
+      {!preset ? <p>Preset not found in the bundled reference.</p> : <>
+        {[["condition", "Requires"], ["anticondition", "Excludes"]].map(([key, label]) => {
+          const rules = Object.entries(preset[key] ?? {});
+          if (!rules.length) return null;
+          return (
+            <section key={key} className="mb-4">
+              <h3 className={`font-semibold ${key === "condition" ? "text-accent" : "text-text-primary"}`}>{label}</h3>
+              {key === "anticondition" && <p className="text-xs text-text-secondary">The preset blocks spawns when all these rules match.</p>}
+              <dl className="mt-2 space-y-2">
+                {rules.map(([rule, value]) => (
+                  <div key={rule} className="border-b border-border pb-2">
+                    <dt className="text-xs text-text-secondary">{PRESET_RULE_LABELS[rule] ?? rule}</dt>
+                    <dd className="wrap-anywhere">{(Array.isArray(value) ? value : [value]).map((item, index) => (
+                      (rule === "neededBaseBlocks" || rule === "neededNearbyBlocks") && typeof item === "string" && item.startsWith("#")
+                        ? <PresetBlockTag key={index} tag={item} />
+                        : <span key={index} className="mr-2 inline-block">{typeof item === "boolean" ? (item ? "Yes" : "No") : typeof item === "string" ? biomeName(item) : JSON.stringify(item)}</span>
+                    ))}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          );
+        })}
+        <details className="mt-3 text-text-secondary">
+          <summary className="cursor-pointer py-2">Technical details</summary>
+          <pre className="whitespace-pre-wrap wrap-anywhere text-xs">{JSON.stringify(preset, null, 2)}</pre>
+        </details>
+      </>}
+    </>
+  );
+}
 import ScannerErrorNotice from "@/components/ScannerErrorNotice";
 import { useState, useEffect, useMemo, useRef, useId } from "react";
 import { parseCobblemonZip } from "@/utils/spawnParser";
@@ -223,6 +286,7 @@ export default function SpawnScanner() {
   const [biomeTagsLoaded, setBiomeTagsLoaded] = useState(false);
 
   const [biomeDetails, setBiomeDetails] = useState(null);
+  const [panelAnchor, setPanelAnchor] = useState(null);
   const biomePanelId = useId();
   const biomeTitleId = useId();
   const biomeCloseRef = useRef(null);
@@ -239,6 +303,46 @@ export default function SpawnScanner() {
 
   useEffect(() => {
     if (!biomeDetails) return;
+    let frame = 0;
+    let placement;
+    const positionPanel = () => {
+      frame = 0;
+      const { trigger } = biomeDetails;
+      const rect = trigger.getBoundingClientRect();
+      const width = Math.min(512, window.innerWidth - 32);
+      if (window.innerWidth < 768) {
+        setPanelAnchor(null);
+        return;
+      }
+      const table = trigger.closest('[role="table"]');
+      const viewport = table?.parentElement?.getBoundingClientRect();
+      const header = table?.querySelector('[role="columnheader"]')?.getBoundingClientRect();
+      const visibleTop = Math.max(0, viewport?.top ?? 0, header?.bottom ?? 0);
+      const visibleBottom = Math.min(window.innerHeight, viewport?.bottom ?? window.innerHeight);
+      if (!trigger.isConnected || rect.bottom <= visibleTop || rect.top >= visibleBottom ||
+          rect.right <= Math.max(0, viewport?.left ?? 0) || rect.left >= Math.min(window.innerWidth, viewport?.right ?? window.innerWidth)) {
+        setBiomeDetails(null);
+        return;
+      }
+      const above = rect.top - 24;
+      const below = window.innerHeight - rect.bottom - 24;
+      if (placement === undefined) placement = below < 360 && above > below;
+      else if ((placement ? above : below) < 220) placement = above > below;
+      const up = placement;
+      const center = (rect.left + rect.right) / 2;
+      const left = Math.min(window.innerWidth - width - 16, Math.max(16, center - width / 2));
+      setPanelAnchor({ up, arrow: Math.max(16, Math.min(width - 16, center - left)), style: {
+        left, width, right: "auto", maxHeight: Math.min(up ? above : below, 640),
+        top: up ? "auto" : rect.bottom + 8, bottom: up ? window.innerHeight - rect.top + 8 : "auto",
+      } });
+    };
+    positionPanel();
+    const schedulePosition = (event) => {
+      if (event.target instanceof Element && event.target.closest('[role="dialog"]')?.id === biomePanelId) return;
+      if (!frame) frame = window.requestAnimationFrame(positionPanel);
+    };
+    window.addEventListener("resize", schedulePosition);
+    window.addEventListener("scroll", schedulePosition, true);
     biomeCloseRef.current?.focus({ preventScroll: true });
     const handleEscape = (event) => {
       if (event.key !== "Escape") return;
@@ -250,8 +354,13 @@ export default function SpawnScanner() {
       target?.focus();
     };
     document.addEventListener("keydown", handleEscape);
-    return () => document.removeEventListener("keydown", handleEscape);
-  }, [biomeDetails]);
+    return () => {
+      document.removeEventListener("keydown", handleEscape);
+      window.removeEventListener("resize", schedulePosition);
+      window.removeEventListener("scroll", schedulePosition, true);
+      window.cancelAnimationFrame(frame);
+    };
+  }, [biomeDetails, biomePanelId]);
 
   const { data, loading, unavailableFiles, error } = useScannerLifecycle(SCANNER_CONFIG);
   const { spawnReports: fileReports } = data;
@@ -403,14 +512,14 @@ export default function SpawnScanner() {
   // Show all tags. Row height is dynamic (DataTable measures each row), so
   // sparse rows stay compact and tag-heavy rows grow only as needed — no
   // fixed max-height clip and no "+N more" nesting.
-  const renderTagList = (tokens, groupKey) => {
+  const renderTagList = (tokens, groupKey, kind) => {
     if (!tokens.length) return null;
 
     return (
       <div className="flex min-w-0 flex-wrap content-start gap-1">
         {tokens.map((tok, i) => {
           const isTagVisual =
-            tok.startsWith("#") || /^[a-zA-Z_\s]+$/.test(tok);
+            kind === "preset" || (kind === "biome" && (tok.startsWith("#") || /^[a-zA-Z_\s]+$/.test(tok)));
           const chipClass = [
             "max-w-full truncate whitespace-nowrap rounded px-1.5 py-0.5 text-xs leading-tight",
             isTagVisual
@@ -426,7 +535,7 @@ export default function SpawnScanner() {
             );
           }
 
-          const content = { title: tok };
+          const content = { title: tok, kind };
           const triggerKey = JSON.stringify([groupKey, i]);
           return (
             <button
@@ -436,7 +545,10 @@ export default function SpawnScanner() {
               aria-haspopup="dialog"
               aria-expanded={biomeDetails?.triggerKey === triggerKey}
               aria-controls={biomePanelId}
-              onClick={(event) => setBiomeDetails({ content, triggerKey, trigger: event.currentTarget })}
+              onClick={(event) => {
+                if (biomeDetails?.triggerKey === triggerKey) closeBiomeDetails();
+                else setBiomeDetails({ content, triggerKey, trigger: event.currentTarget });
+              }}
               className={`cursor-pointer text-left hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${chipClass}`}
             >
               {tok}
@@ -519,7 +631,7 @@ export default function SpawnScanner() {
               ) : null,
           };
         }
-        if (col.key === "biomes" || col.key === "antiBiomes") {
+        if (col.key === "biomes" || col.key === "antiBiomes" || col.key === "presets") {
           return {
             key: col.key,
             label: col.label,
@@ -530,7 +642,7 @@ export default function SpawnScanner() {
                 .split(/[|,]/)
                 .map((t) => t.trim())
                 .filter(Boolean);
-              return tokens.length ? renderTagList(tokens, [row._rowId, col.key]) : null;
+              return tokens.length ? renderTagList(tokens, [row._rowId, col.key], col.key === "presets" ? "preset" : "biome") : null;
             },
           };
         }
@@ -579,7 +691,8 @@ export default function SpawnScanner() {
   ].filter(Boolean);
   const hasData = fileReports.length > 0;
 
-  const biomeReference = biomeDetails ? resolveBiomeTag(biomeDetails.content.title, biomeTagsMap) : null;
+  const isPreset = biomeDetails?.content.kind === "preset";
+  const biomeReference = biomeDetails && !isPreset ? resolveBiomeTag(biomeDetails.content.title, biomeTagsMap) : null;
 
   return (
     <div className="flex flex-col gap-4">
@@ -815,24 +928,27 @@ export default function SpawnScanner() {
           id={biomePanelId}
           role="dialog"
           aria-labelledby={biomeTitleId}
-          className="fixed bottom-2 right-2 z-50 flex max-h-[calc(100dvh-1rem)] w-[calc(100vw-1rem)] max-w-lg flex-col rounded-lg border border-border bg-bg-base text-sm text-text-primary"
+          style={panelAnchor?.style}
+          className="fixed bottom-2 right-2 z-50 flex max-h-[calc(100dvh-1rem)] w-[calc(100vw-1rem)] max-w-lg flex-col rounded-xl border border-border bg-bg-base text-sm text-text-primary shadow-xl sm:bottom-4 sm:right-4 sm:max-h-[min(80dvh,48rem)]"
         >
+          {panelAnchor && <span aria-hidden="true" style={{ left: panelAnchor.arrow }} className={`pointer-events-none absolute size-3 -translate-x-1/2 rotate-45 border-border bg-bg-base ${panelAnchor.up ? "-bottom-[7px] border-b border-r" : "-top-[7px] border-l border-t"}`} />}
           <div className="flex shrink-0 items-start justify-between gap-3 border-b border-border p-3">
             <h2 className="min-w-0 max-h-[25dvh] overflow-y-auto wrap-anywhere font-semibold">
-              Biome tag details
+              {isPreset ? "Spawn preset details" : "Biome tag details"}
               <code id={biomeTitleId} className="mt-1 block text-xs font-normal text-accent">{biomeDetails.content.title}</code>
             </h2>
             <button
               ref={biomeCloseRef}
               type="button"
               onClick={closeBiomeDetails}
-              aria-label="Close biome details"
+              aria-label={isPreset ? "Close preset details" : "Close biome details"}
               className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-text-secondary hover:bg-bg-surface-2 hover:text-text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               <X size={18} aria-hidden="true" />
             </button>
           </div>
-          <div tabIndex={0} aria-label="Biome entries" className="min-h-0 overflow-y-auto px-3 py-2 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent">
+          <div key={biomeDetails.triggerKey} tabIndex={0} aria-label={isPreset ? "Preset rules" : "Biome entries"} className="min-h-0 overflow-y-auto overscroll-contain px-4 py-3 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent">
+            {isPreset ? <PresetDetails presetId={biomeDetails.content.title} /> : <>
             <p className="mb-3 text-xs text-text-secondary">Cobblemon 1.8.4 and Minecraft Java 1.21.1, including Fabric’s shared biome tags. Your server’s mods and datapacks may differ.</p>
             {!biomeTagsLoaded ? <p>Loading biome reference…</p> : !Object.keys(biomeTagsMap).length ? (
               <p>Could not load the biome reference.</p>
@@ -876,9 +992,10 @@ export default function SpawnScanner() {
                 )}
               </>
             )}
+            </>}
           </div>
-          <p className="shrink-0 border-t border-border px-3 py-2 text-xs text-text-secondary">
-            Close or press Escape to return to the biome tag.
+          <p className="hidden shrink-0 border-t border-border px-4 py-2 text-xs text-text-secondary sm:block">
+            Press Escape to return to the {isPreset ? "preset" : "biome tag"}.
           </p>
         </div>
       )}

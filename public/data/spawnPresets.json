@@ -1,0 +1,281 @@
+{
+  "cobblemon:ancient_city": {
+    "condition": {
+      "maxY": 62,
+      "neededNearbyBlocks": [
+        "#cobblemon:ancient_city_blocks"
+      ],
+      "structures": [
+        "minecraft:ancient_city"
+      ]
+    }
+  },
+  "cobblemon:derelict": {
+    "anticondition": {
+      "neededBaseBlocks": [
+        "#cobblemon:natural"
+      ]
+    },
+    "condition": {
+      "canSeeSky": false,
+      "maxLight": 0
+    }
+  },
+  "cobblemon:desert_pyramid": {
+    "anticondition": {
+      "neededBaseBlocks": [
+        "minecraft:blue_terracotta",
+        "minecraft:orange_terracotta"
+      ]
+    },
+    "condition": {
+      "minY": 48,
+      "neededBaseBlocks": [
+        "minecraft:sandstone"
+      ],
+      "neededNearbyBlocks": [
+        "#cobblemon:desert_pyramid_blocks"
+      ]
+    }
+  },
+  "cobblemon:foliage": {
+    "condition": {
+      "neededNearbyBlocks": [
+        "#minecraft:leaves",
+        "#c:leaves"
+      ]
+    }
+  },
+  "cobblemon:jungle_pyramid": {
+    "condition": {
+      "minY": 48,
+      "neededBaseBlocks": [
+        "minecraft:cobblestone",
+        "minecraft:mossy_cobblestone"
+      ],
+      "neededNearbyBlocks": [
+        "#cobblemon:jungle_pyramid_blocks"
+      ]
+    }
+  },
+  "cobblemon:lava": {
+    "condition": {
+      "fluid": "#minecraft:lava"
+    }
+  },
+  "cobblemon:mansion": {
+    "condition": {
+      "minY": 62,
+      "neededBaseBlocks": [
+        "minecraft:birch_planks",
+        "minecraft:double_smooth_stone_slab",
+        "minecraft:oak_planks",
+        "minecraft:polished_andesite",
+        "#minecraft:wool",
+        "#minecraft:wool_carpets"
+      ],
+      "neededNearbyBlocks": [
+        "#cobblemon:mansion_blocks"
+      ],
+      "structures": [
+        "minecraft:mansion",
+        "minecraft:woodland_mansion"
+      ]
+    }
+  },
+  "cobblemon:mansion_bedrooms": {
+    "condition": {
+      "minY": 62,
+      "neededBaseBlocks": [
+        "minecraft:birch_planks",
+        "minecraft:double_smooth_stone_slab",
+        "minecraft:oak_planks",
+        "minecraft:polished_andesite",
+        "#minecraft:wool",
+        "#minecraft:wool_carpets"
+      ],
+      "neededNearbyBlocks": [
+        "#cobblemon:mansion_bedroom_blocks"
+      ],
+      "structures": [
+        "minecraft:mansion",
+        "minecraft:woodland_mansion"
+      ]
+    }
+  },
+  "cobblemon:mansion_dining": {
+    "condition": {
+      "minY": 62,
+      "neededBaseBlocks": [
+        "minecraft:birch_planks",
+        "minecraft:double_smooth_stone_slab",
+        "minecraft:oak_planks",
+        "minecraft:polished_andesite",
+        "#minecraft:wool",
+        "#minecraft:wool_carpets"
+      ],
+      "neededNearbyBlocks": [
+        "#cobblemon:mansion_dining_blocks"
+      ],
+      "structures": [
+        "minecraft:mansion",
+        "minecraft:woodland_mansion"
+      ]
+    }
+  },
+  "cobblemon:natural": {
+    "anticondition": {
+      "neededBaseBlocks": [
+        "minecraft:farmland"
+      ]
+    },
+    "condition": {
+      "neededBaseBlocks": [
+        "#cobblemon:natural"
+      ]
+    }
+  },
+  "cobblemon:nether_fossil": {
+    "condition": {
+      "neededNearbyBlocks": [
+        "minecraft:bone_block"
+      ],
+      "structures": [
+        "minecraft:nether_fossil"
+      ]
+    }
+  },
+  "cobblemon:redstone": {
+    "anticondition": {
+      "neededBaseBlocks": [
+        "#cobblemon:redstone_blocks"
+      ]
+    },
+    "condition": {
+      "neededNearbyBlocks": [
+        "#minecraft:redstone_ores",
+        "#cobblemon:redstone_blocks",
+        "#c:redstone_ores"
+      ]
+    }
+  },
+  "cobblemon:ruined_portal": {
+    "condition": {
+      "neededNearbyBlocks": [
+        "#cobblemon:ruined_portal_blocks"
+      ],
+      "structures": [
+        "#minecraft:ruined_portal"
+      ]
+    }
+  },
+  "cobblemon:saccharine_tree": {
+    "condition": {
+      "neededNearbyBlocks": [
+        "cobblemon:saccharine_leaves",
+        "cobblemon:saccharine_log",
+        "cobblemon:saccharine_wood",
+        "cobblemon:stripped_saccharine_log",
+        "cobblemon:stripped_saccharine_wood"
+      ]
+    }
+  },
+  "cobblemon:salt": {
+    "condition": {
+      "biomes": [
+        "biomesoplenty:hot_springs",
+        "biomesoplenty:wasteland",
+        "biomesoplenty:wasteland_steppe",
+        "terralith:amethyst_canyon",
+        "terralith:amethyst_rainforest",
+        "terralith:skylands_winter",
+        "terralith:yellowstone",
+        "wythers:calcite_caverns",
+        "wythers:calcite_coast",
+        "wythers:mediterranean_island_thermal_spring",
+        "wythers:salt_lakes_pink",
+        "wythers:salt_lakes_turquoise",
+        "wythers:salt_lakes_white",
+        "wythers:thermal_taiga"
+      ]
+    }
+  },
+  "cobblemon:stronghold": {
+    "condition": {
+      "maxY": 62,
+      "neededBaseBlocks": [
+        "#minecraft:stone_bricks"
+      ],
+      "neededNearbyBlocks": [
+        "minecraft:cracked_stone_bricks",
+        "minecraft:mossy_stone_bricks"
+      ]
+    }
+  },
+  "cobblemon:trail_ruins": {
+    "condition": {
+      "minY": 32,
+      "neededBaseBlocks": [
+        "#minecraft:convertable_to_mud",
+        "#minecraft:sand",
+        "#minecraft:trail_ruins_replaceable",
+        "#cobblemon:trail_ruins_blocks",
+        "minecraft:cobblestone",
+        "minecraft:stone",
+        "minecraft:stone_bricks"
+      ],
+      "neededNearbyBlocks": [
+        "#cobblemon:trail_ruins_blocks"
+      ],
+      "structures": [
+        "minecraft:trail_ruins"
+      ]
+    }
+  },
+  "cobblemon:treetop": {
+    "condition": {
+      "neededBaseBlocks": [
+        "#cobblemon:trees"
+      ]
+    }
+  },
+  "cobblemon:urban": {
+    "anticondition": {
+      "structures": [
+        "#minecraft:village",
+        "minecraft:trail_ruins"
+      ]
+    },
+    "condition": {
+      "neededNearbyBlocks": [
+        "#cobblemon:concrete_blocks"
+      ]
+    }
+  },
+  "cobblemon:water": {
+    "condition": {
+      "fluid": "#minecraft:water"
+    }
+  },
+  "cobblemon:webs": {
+    "condition": {
+      "biomes": [
+        "biomesoplenty:spider_nest",
+        "terralith:cave/infested_caves",
+        "wythers:forbidden_forest",
+        "wythers:phantasmal_forest",
+        "wythers:phantasmal_swamp"
+      ]
+    }
+  },
+  "cobblemon:wild": {
+    "anticondition": {
+      "neededNearbyBlocks": [
+        "#cobblemon:concrete_blocks"
+      ],
+      "structures": [
+        "#minecraft:village"
+      ]
+    }
+  }
+}
